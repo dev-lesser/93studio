@@ -4,3 +4,5 @@ key.properties
 .env
 .env.*
 .DS_Store
+*.aab
+*.apk
