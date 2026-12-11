@@ -4,11 +4,11 @@ Play Console > Store listing > English (United States) en-US
 [App name] 30 chars max (now 28)
 Mimamo: Fever & Dose Tracker
 
-[Short description] 80 chars max (now 63)
-Log temperature, symptoms and medicine times. No login. No ads.
+[Short description] 80 chars max (now 73)
+Fever log for kids & family: temperature, symptoms, dose times. No login.
 
 [Full description] 4000 chars max
-When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo is a simple fever and medicine log for your family: record temperature, symptoms and doses in a few taps and see it all at a glance.
+When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo is a simple fever and medicine log for your family: record temperature, symptoms and doses in a few taps and see it all at a glance. Add parents, grandparents and kids, and keep each person's log separate.
 
 WHEN IT HELPS
 - Tracking a child's fever as it rises and falls
