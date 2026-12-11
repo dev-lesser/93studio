@@ -4,10 +4,12 @@ Play Console > Store listing > English (United States) en-US
 [App name] 30 chars max (now 28)
 Mimamo: Fever & Dose Tracker
 
-[Short description] 80 chars max (now 73)
-Fever log for kids & family: temperature, symptoms, dose times. No login.
+[Short description] 80 chars max (now 79)
+Log fever, symptoms & doses for your family. No ads, no login, no subscription.
 
 [Full description] 4000 chars max
+Mimamo is a log, not a thermometer: you enter the reading from your own thermometer, and it keeps every temperature, symptom and dose in one place.
+
 When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo is a simple fever and medicine log for your family: record temperature, symptoms and doses in a few taps and see it all at a glance. Add parents, grandparents and kids, and keep each person's log separate.
 
 WHEN IT HELPS
@@ -20,7 +22,7 @@ NO LOGIN, NO ADS
 Open the app and start. Your records stay on your phone and are never sent to a server. There are no ads.
 
 TEMPERATURE LOG
-Tap + and - to match the thermometer reading, then save. Hold to change quickly. Works in Celsius and Fahrenheit, with an optional baseline line on the chart.
+Tap + and - to match the thermometer reading, then save. Hold to change quickly. Works in Celsius and Fahrenheit.
 
 SYMPTOM LOG
 Log cough, runny nose, sore throat, headache, stomachache, vomiting, diarrhea, rash and more with mild, moderate or severe. Add your own.
@@ -32,13 +34,14 @@ FEVER CHART
 View 24-hour, 3-day or 7-day charts with markers for when medicine was given.
 
 CLINIC SUMMARY
-Send a text or image summary of temperature, symptoms and doses for any period, or export a backup file.
+Send a text or image summary of temperature, symptoms and doses for any period, or export your log file.
 
 FOR THE WHOLE FAMILY
 Add several people and keep each person's log separate.
 
 Available in English, Korean and Japanese.
 
-Free for now. Some features may become paid later. Records already on your device stay yours.
+ONE-TIME PURCHASE
+Pay once. No subscription, no ads, no in-app purchases, no account. Future updates are included. Your records stay on your phone.
 
 Mimamo is a logging tool. It does not diagnose, treat or recommend doses. Ask a doctor or pharmacist about medical decisions.
