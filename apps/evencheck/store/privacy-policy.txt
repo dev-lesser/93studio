@@ -1,6 +1,6 @@
 Evencheck Privacy Policy
 Effective: 2026-12-11
-Developer: 93studio (contact: jmchoi0731@gmail.com)
+Developer: 93studio (contact: mindful.kit.app@gmail.com)
 
 Data we collect: Evencheck collects no personal data. There is no sign-up or login. The app does not ask for your name, email, location, contacts, or your bank login.
 Where your register lives: Accounts, payees, check numbers, dates and amounts you enter are stored only on your device. They are not sent to the developer's servers or to any third party.

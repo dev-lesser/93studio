@@ -1,6 +1,6 @@
 미마모 개인정보 처리방침 (초안) / ミマモ プライバシーポリシー / Mimamo Privacy Policy
 시행일 / 施行日 / Effective: 2026-12-11
-운영자 / 運営者 / Developer: 93studio  (문의 / 連絡先 / Contact: jmchoi0731@gmail.com)
+운영자 / 運営者 / Developer: 93studio  (문의 / 連絡先 / Contact: mindful.kit.app@gmail.com)
 
 [한국어]
 1. 수집하는 정보: 미마모는 개인정보를 수집하지 않아요. 가입과 로그인이 없고, 이름, 이메일, 위치, 연락처 등을 요구하지 않아요.
