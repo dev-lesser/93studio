@@ -1,0 +1,6 @@
+*.jks
+*.keystore
+key.properties
+.env
+.env.*
+.DS_Store

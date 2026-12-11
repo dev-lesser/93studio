@@ -1,0 +1,42 @@
+Play Console > Store listing > English (United States) en-US
+(Target country: United States)
+
+[App name] 30 chars max (now 28)
+Mimamo: Fever & Dose Tracker
+
+[Short description] 80 chars max (now 63)
+Log temperature, symptoms and medicine times. No login. No ads.
+
+[Full description] 4000 chars max
+When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo is a simple fever and medicine log for your family: record temperature, symptoms and doses in a few taps and see it all at a glance.
+
+WHEN IT HELPS
+- Tracking a child's fever as it rises and falls
+- Remembering when the last dose of fever reducer was given
+- Showing the pediatrician exactly when the fever started and how high it got
+- Keeping parents and caregivers on the same page (share a summary)
+
+NO LOGIN, NO ADS
+Open the app and start. Your records stay on your phone and are never sent to a server. There are no ads.
+
+TEMPERATURE LOG
+Tap + and - to match the thermometer reading, then save. Hold to change quickly. Works in Celsius and Fahrenheit, with an optional baseline line on the chart.
+
+SYMPTOM LOG
+Log cough, runny nose, sore throat, headache, stomachache, vomiting, diarrhea, rash and more with mild, moderate or severe. Add your own.
+
+DOSE LOG AND TIME SINCE LAST DOSE
+Tap once after giving a medicine. See how many hours and minutes have passed since the last dose. Hold the button to log an earlier time. Add your own medicine names and reorder them.
+
+FEVER CHART
+View 24-hour, 3-day or 7-day charts with markers for when medicine was given.
+
+CLINIC SUMMARY
+Send a text or image summary of temperature, symptoms and doses for any period, or export a backup file.
+
+FOR THE WHOLE FAMILY
+Add several people and keep each person's log separate.
+
+Available in English, Korean and Japanese.
+
+Mimamo is a logging tool. It does not diagnose, treat or recommend doses. Ask a doctor or pharmacist about medical decisions.

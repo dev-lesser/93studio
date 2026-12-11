@@ -1,0 +1,33 @@
+미마모 개인정보 처리방침 (초안) / ミマモ プライバシーポリシー / Mimamo Privacy Policy
+시행일 / 施行日 / Effective: 2026-12-11
+운영자 / 運営者 / Developer: 93studio  (문의 / 連絡先 / Contact: jmchoi0731@gmail.com)
+
+[한국어]
+1. 수집하는 정보: 미마모는 개인정보를 수집하지 않아요. 가입과 로그인이 없고, 이름, 이메일, 위치, 연락처 등을 요구하지 않아요.
+2. 기록 저장: 사용자가 입력한 이름(별명), 체온, 증상, 복용 기록은 사용자의 기기 안에만 저장돼요. 개발자의 서버나 제3자에게 전송하지 않아요.
+3. 인터넷 사용: 앱은 인터넷 권한을 사용하지 않아요. 광고, 분석, 추적 도구도 넣지 않았어요.
+4. 공유: 사용자가 직접 "글자로 보내기", "이미지로 보내기", "기록 파일 내보내기"를 눌렀을 때만 기기의 공유 기능으로 내용이 전달돼요. 어디로 보낼지는 사용자가 정해요.
+5. 삭제: 앱 안에서 사람의 기록을 삭제하거나 앱을 삭제하면 기기의 기록도 모두 지워져요.
+6. 아동: 미마모는 보호자가 가족의 기록을 남기는 앱이며, 아동으로부터 직접 정보를 수집하지 않아요.
+7. 의료 면책: 기록용 앱이며 진단이나 치료를 대신하지 않아요.
+8. 변경: 방침이 바뀌면 이 문서를 고쳐 시행일을 갱신해요.
+
+[日本語]
+1. 収集する情報：ミマモは個人情報を収集しません。会員登録やログインはなく、氏名・メール・位置情報・連絡先などを求めません。
+2. 記録の保存：入力された名前（ニックネーム）、体温、症状、服薬の記録は、お使いの端末の中にのみ保存され、開発者のサーバーや第三者には送信されません。
+3. インターネット：本アプリはインターネット権限を使用しません。広告、分析、トラッキングのツールも含みません。
+4. 共有：ユーザーが「テキストで送る」「画像で送る」「記録ファイルの書き出し」を操作したときのみ、端末の共有機能を通じて内容が渡されます。送り先はユーザーが選びます。
+5. 削除：アプリ内で人の記録を削除するか、アプリをアンインストールすると、端末内の記録もすべて消えます。
+6. 子ども：本アプリは保護者が家族の記録を残すためのもので、子どもから直接情報を収集しません。
+7. 医療に関する免責：記録用のアプリであり、診断や治療の代わりにはなりません。
+8. 変更：方針を変更した場合は本文書を更新し、施行日を改めます。
+
+[English]
+1. Data we collect: Mimamo collects no personal data. There is no sign-up or login, and the app does not ask for your name, email, location or contacts.
+2. Where records live: Names (nicknames), temperatures, symptoms and doses you enter are stored only on your device. They are not sent to the developer's servers or any third party.
+3. Internet: The app does not use the internet permission and contains no ads, analytics or tracking.
+4. Sharing: Content leaves the app only when you choose "send as text", "send as image" or "export backup", through your device's share sheet. You choose the destination.
+5. Deletion: Deleting a person in the app, or uninstalling the app, removes the records from your device.
+6. Children: Mimamo is used by parents and caregivers to log family records and does not collect information directly from children.
+7. Medical disclaimer: This is a tracking app and does not replace diagnosis or treatment.
+8. Changes: If this policy changes, this page is updated with a new effective date.
