@@ -1,0 +1,12 @@
+Evencheck Privacy Policy
+Effective: 2026-12-11
+Developer: 93studio (contact: jmchoi0731@gmail.com)
+
+Data we collect: Evencheck collects no personal data. There is no sign-up or login. The app does not ask for your name, email, location, contacts, or your bank login.
+Where your register lives: Accounts, payees, check numbers, dates and amounts you enter are stored only on your device. They are not sent to the developer's servers or to any third party.
+Internet: The app does not use the internet permission and contains no ads, analytics or tracking.
+Sharing: Content leaves the app only when you choose to export a CSV or a backup file. It is passed to your device's share sheet and you choose the destination.
+Deletion: Deleting an account in the app, or uninstalling the app, removes the records from your device.
+Children: Evencheck is not directed to children under 13 and does not knowingly collect information from them.
+Not financial advice: Evencheck is a record-keeping tool. It is not connected to your bank. Always check your official bank statement.
+Changes: If this policy changes, this page is updated with a new effective date.

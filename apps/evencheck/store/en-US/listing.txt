@@ -1,0 +1,31 @@
+Play Console > Store listing > English (United States) en-US
+(Target country: United States)
+
+[App name] 30 chars max (now 29)
+Evencheck: Checkbook Register
+
+[Short description] 80 chars max (now 78)
+Log checks and deposits, tick them off, and match your bank to $0.00.
+
+[Full description] 4000 chars max
+Evencheck is a simple digital checkbook register. Write down every check, payment and deposit the way you would on paper, then compare with your bank and see exactly what is missing. No bank login. No account. No ads.
+
+HOW IT WORKS
+1. Add a withdrawal or deposit. Big buttons, a number pad, and quick +$1, +$10, +$100 and +$1,000 buttons.
+2. Tick each item once your bank shows it.
+3. Type the balance your bank shows. Evencheck tells you the difference, and when it reaches $0.00 you are even with your bank.
+
+BUILT FOR EVERYDAY USE
+- Your balance is always at the top, in large type.
+- "Not at bank yet" shows what you have written but the bank has not cleared.
+- Check numbers, dates and payees. Recent payees are one tap away.
+- Repeating bills and paychecks: weekly, every 2 weeks, or monthly. They catch up on their own if you have been away.
+- Search by payee, check number or amount. Show only withdrawals, deposits, or items not ticked yet.
+- Sort by newest, oldest or biggest.
+- Several accounts, such as Checking and Savings.
+- Light and dark appearance that follows your phone.
+
+NO LOGIN, NO ADS, PRIVATE BY DESIGN
+Your register stays on your phone. Evencheck does not ask for your bank login and does not connect to your bank. The app does not use the internet. You can export a CSV or a backup file and share it only when you choose.
+
+Evencheck is a record-keeping tool. It does not give financial advice, and it is not connected to your bank, so always check your official bank statement.

@@ -1,0 +1,27 @@
+Play Console 입력 가이드 - Evencheck (kr.studio93.evencheck). 제 판단 기준이며, 최종 응답 책임은 계정 소유자에게 있어요
+
+앱 이름: Evencheck: Checkbook Register / 기본 언어: English (United States) / 앱 / 무료
+카테고리: 금융 (Finance). 대안: 생산성. 금융 카테고리는 "금융 기능 선언"에서 대출·결제·투자 등 해당 없음으로 답해요.
+스토어 등록정보: en-US/listing.txt, 앱 아이콘 app-icon-512.png, 그래픽 이미지 feature-graphic-1024x500.png, 휴대전화 스크린샷 en-US/screenshots/01~05 (1080x1920)
+개인정보처리방침 URL: https://dev-lesser.github.io/93studio/evencheck/privacy.html (GitHub Pages 배포 후 열리는지 확인)
+앱 서명: Play App Signing 사용. 업로드 키는 ~/Desktop/93studio/evencheck-release-key/ (저장소에는 없음)
+올릴 파일: checkbook-register/build/app/outputs/bundle/release/app-release.aab (버전 1.0.0, 코드 1)
+
+콘텐츠 등급 설문 (IARC)
+- 폭력, 성적 콘텐츠, 욕설, 약물, 도박: 모두 "아니요"
+- 사용자 간 상호작용, 사용자 생성 콘텐츠 공유, 위치 공유, 디지털 구매: "아니요"
+- 예상 결과: 전체 이용가 계열
+
+데이터 보안 섹션
+- 데이터 수집: "수집하는 데이터 없음" / 데이터 공유: "없음"
+- 전송 중 암호화: 해당 없음 (인터넷 권한 없음)
+- 데이터 삭제 요청: 앱 삭제 시 모두 삭제 (서버 데이터 없음)
+
+앱 콘텐츠 선언
+- 광고: 아니요
+- 대상 연령: 만 18세 이상 (아동 대상 아님)
+- 금융 기능: 대출, 결제, 송금, 투자, 가상화폐 모두 아님. 기록용 장부 앱이며 은행과 연동되지 않음
+- 정부 앱, 뉴스 앱, 건강 앱, 소셜 기능: 해당 없음
+- 연락처 이메일: Play Console 개발자 계정의 공개 연락처와 개인정보처리방침의 이메일이 같은지 확인
+
+출시: 먼저 내부 테스트 트랙. 개인 계정이라면 프로덕션 전 비공개 테스트(테스터 12명, 14일)가 필요할 수 있어요. 계정 유형을 Play Console에서 확인하세요.
