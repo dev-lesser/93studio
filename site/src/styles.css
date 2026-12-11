@@ -4,7 +4,7 @@
 
 /* Page-only values: each app keeps the colour it ships with. */
 :root {
-  --studio-blue: #3182f6;
+  --studio-blue: #191f28;
   --app-mimamo: #1f3358;
   --app-mimamo-soft: #e6ecf6;
   --app-evencheck: #111214;
@@ -20,6 +20,7 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI"
 .band-mimamo { background: var(--app-mimamo); color: #fff; }
 .band-evencheck { background: var(--app-evencheck); color: #f7f7f5; }
 .band-evencheck .status, .band-evencheck .bandlink { color: var(--app-evencheck-mint); }
+.band-evencheck .icon { outline: 1px solid rgba(255, 255, 255, .22); outline-offset: -1px; }
 .band-wolha { background: var(--app-wolha); color: var(--app-wolha-ink); }
 .band .sub { opacity: .72; }
 .numeral { font-weight: 700; letter-spacing: -0.045em; line-height: .9; font-variant-numeric: tabular-nums; }
