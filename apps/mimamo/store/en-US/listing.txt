@@ -39,4 +39,6 @@ Add several people and keep each person's log separate.
 
 Available in English, Korean and Japanese.
 
+Free for now. Some features may become paid later. Records already on your device stay yours.
+
 Mimamo is a logging tool. It does not diagnose, treat or recommend doses. Ask a doctor or pharmacist about medical decisions.
