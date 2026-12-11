@@ -44,7 +44,7 @@ function Hero() {
         </Heading>
       </div>
       <Text className="rise" style={{['--d' as string]: '200ms'}} type="large" color="secondary" textWrap="pretty">
-        93studio is an independent app studio in Seoul. We look for everyday problems that nothing solves well, then build the app ourselves: a family fever log, a checkbook that matches your bank, a daily Saju reading.
+        93studio builds mobile apps for everyday problems that nothing solves well.
       </Text>
       <HStack gap={3} className="rise" style={{['--d' as string]: '320ms'}}>
         <Button label="See our apps" variant="primary" href="#apps" />
@@ -163,7 +163,7 @@ function About() {
       <VStack gap={4}>
         <Heading level={2} type="display-2">About 93studio</Heading>
         <Text type="large" color="secondary" textWrap="pretty">
-          93studio is a one-person studio based in Seoul, Korea. We design and build every app ourselves,
+          93studio is a one-person studio. We design and build every app ourselves,
           from the first sketch to the store listing.
         </Text>
       </VStack>
