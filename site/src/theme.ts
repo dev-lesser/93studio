@@ -11,6 +11,7 @@ export const studioTheme = defineTheme({
     heading: {family: 'Pretendard Variable', fallbacks: 'Pretendard, -apple-system, Segoe UI, sans-serif', weight: 'bold'},
   },
   radius: {base: 12, multiplier: 1.4},
+  components: {button: {base: {borderRadius: 'var(--radius-md)'}}},
   tokens: {
     '--color-accent': ['#3182f6', '#4593fc'],
     '--color-background-body': ['#ffffff', '#17171c'],

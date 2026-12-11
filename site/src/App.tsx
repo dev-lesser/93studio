@@ -4,7 +4,7 @@ import {Text, Heading} from '@astryxdesign/core/Text';
 import {Button} from '@astryxdesign/core/Button';
 import {Link} from '@astryxdesign/core/Link';
 import {Divider} from '@astryxdesign/core/Divider';
-import {Reveal, CountNumber} from './motion';
+import {Reveal} from './motion';
 
 const CONTACT_EMAIL = 'mindful.kit.app@gmail.com';
 const ADDRESS = ['3224, 26 Teheran-ro 6-gil', 'Gangnam-gu, Seoul, 06240', 'Republic of Korea'];
@@ -28,7 +28,6 @@ function Header() {
       <Text type="large" weight="bold">93studio</Text>
       <HStack gap={5} vAlign="center">
         <Link href="#apps">Apps</Link>
-        <Link href="#about">About</Link>
         <Link href="#contact">Contact</Link>
       </HStack>
     </HStack>
@@ -44,7 +43,7 @@ function Hero() {
         </Heading>
       </div>
       <Text className="rise" style={{['--d' as string]: '200ms'}} type="large" color="secondary" textWrap="pretty">
-        93studio builds mobile apps for everyday problems that nothing solves well.
+        93studio develops and publishes mobile apps.
       </Text>
       <HStack gap={3} className="rise" style={{['--d' as string]: '320ms'}}>
         <Button label="See our apps" variant="primary" href="#apps" />
@@ -66,11 +65,7 @@ function Mimamo() {
               A fever and medicine log for the whole family.
             </Text>
           </VStack>
-          <Text className="sub" color="inherit" textWrap="pretty">
-            Record a temperature, a symptom or a dose in a few taps, and see how long ago the last
-            dose was given. Everything stays on the phone, with no sign-up. Available in English,
-            Korean and Japanese.
-          </Text>
+          <Text className="sub" color="inherit" textWrap="pretty">Record temperatures, symptoms and doses for each family member.</Text>
           <Link className="bandlink" href="./privacy/mimamo.html" type="inherit">Privacy policy</Link>
         </VStack>
         <HStack hAlign="center">
@@ -92,17 +87,10 @@ function Evencheck() {
           <VStack gap={2}>
             <Heading level={3} type="display-3" color="inherit">Evencheck</Heading>
             <Text type="large" color="inherit" textWrap="balance">
-              A checkbook register that matches your bank to the cent.
+              A checkbook register.
             </Text>
           </VStack>
-          <Text className="sub" color="inherit" textWrap="pretty">
-            Log checks and deposits, tick each one when your bank shows it, and watch the
-            difference shrink to zero. It never asks for your bank login.
-          </Text>
-        </VStack>
-        <VStack gap={1}>
-          <CountNumber from={142.18} to={0} decimals={2} prefix="$" label="Difference of $0.00" hint="Press to replay the count down" />
-          <Text className="sub" color="inherit" size="sm">The difference, once you are even</Text>
+          <Text className="sub" color="inherit" textWrap="pretty">Log checks and deposits and reconcile them against your bank statement.</Text>
         </VStack>
         <Link className="bandlink" href="./privacy/evencheck.html" type="inherit">Privacy policy</Link>
       </VStack>
@@ -119,17 +107,10 @@ function Wolha() {
           <VStack gap={2}>
             <Heading level={3} type="display-3" color="inherit">Wolha</Heading>
             <Text type="large" color="inherit" textWrap="balance">
-              A daily Saju reading, in pixel-art form.
+              A daily Saju reading app.
             </Text>
           </VStack>
-          <Text className="sub" color="inherit" textWrap="pretty">
-            Saju is the Korean four-pillars tradition. Wolha turns a birth date into a daily score,
-            a weekly reading and a pixel character. The app is currently in Korean.
-          </Text>
-        </VStack>
-        <VStack gap={1}>
-          <CountNumber from={0} to={82} label="Today's score of 82" hint="Press to replay the count up" />
-          <Text className="sub" color="inherit" size="sm">Today's score, out of 100</Text>
+          <Text className="sub" color="inherit" textWrap="pretty">Daily and weekly readings based on your birth date. Available in Korean.</Text>
         </VStack>
         <Link className="bandlink" href="./privacy/wolha.html" type="inherit">Privacy policy</Link>
       </VStack>
@@ -147,39 +128,6 @@ function Apps() {
           <Evencheck />
           <Wolha />
         </Grid>
-      </VStack>
-    </VStack>
-  );
-}
-
-function About() {
-  const items = [
-    ['One job per app', 'Each app has a single purpose and a screen you can understand in a few seconds.'],
-    ['Your records, your phone', 'Mimamo and Evencheck work without an account and keep your records on your device.'],
-    ['Honest about limits', 'Mimamo and Evencheck are record-keeping tools. They do not give medical or financial advice.'],
-  ];
-  return (
-    <VStack gap={8} paddingBlock={10} id="about" maxWidth={820}>
-      <VStack gap={4}>
-        <Heading level={2} type="display-2">About 93studio</Heading>
-        <Text type="large" color="secondary" textWrap="pretty">
-          93studio is a one-person studio. We design and build every app ourselves,
-          from the first sketch to the store listing.
-        </Text>
-      </VStack>
-      <VStack gap={0}>
-        {items.map(([title, body], i) => (
-          <Reveal key={title} delay={i * 90}>
-            <Divider />
-            <VStack paddingBlock={5}>
-              <Grid width="100%" columns={{minWidth: 240, repeat: 'fit'}} gap={3}>
-                <Heading level={3}>{title}</Heading>
-                <Text color="secondary" textWrap="pretty">{body}</Text>
-              </Grid>
-            </VStack>
-          </Reveal>
-        ))}
-        <Divider />
       </VStack>
     </VStack>
   );
@@ -219,7 +167,6 @@ export function App() {
             <Header />
             <Hero />
             <Apps />
-            <About />
             <Contact />
           </LayoutContent>
         }

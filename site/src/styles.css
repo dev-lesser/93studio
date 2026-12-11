@@ -7,8 +7,8 @@
   --studio-blue: #3182f6;
   --app-mimamo: #1f3358;
   --app-mimamo-soft: #e6ecf6;
-  --app-evencheck: #1d5e4c;
-  --app-evencheck-soft: #e3f0ea;
+  --app-evencheck: #111214;
+  --app-evencheck-mint: #3fe09b;
   --app-wolha: #f4efe1;
   --app-wolha-ink: #3a3226;
 }
@@ -18,7 +18,8 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI"
 
 .band { border-radius: 28px; overflow: hidden; }
 .band-mimamo { background: var(--app-mimamo); color: #fff; }
-.band-evencheck { background: var(--app-evencheck); color: #fff; }
+.band-evencheck { background: var(--app-evencheck); color: #f7f7f5; }
+.band-evencheck .status, .band-evencheck .bandlink { color: var(--app-evencheck-mint); }
 .band-wolha { background: var(--app-wolha); color: var(--app-wolha-ink); }
 .band .sub { opacity: .72; }
 .numeral { font-weight: 700; letter-spacing: -0.045em; line-height: .9; font-variant-numeric: tabular-nums; }
@@ -50,4 +51,5 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI"
   .phone, .numeral { transition: none; }
 }
 
-.status { display: inline-block; padding: 5px 12px; border: 1px solid currentColor; border-radius: 999px; font-size: 13px; font-weight: 600; opacity: .8; white-space: nowrap; }
+.status { display: inline-block; padding: 6px 10px; background: rgba(255, 255, 255, .14); border-radius: 8px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.band-wolha .status { background: rgba(58, 50, 38, .1); }
