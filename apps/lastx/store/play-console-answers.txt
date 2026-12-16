@@ -1,0 +1,13 @@
+Play Console answers (my recommendations; the account owner is responsible for the final answers)
+
+App category: Tools (alternative: Finance. Finance may trigger extra declarations, so Tools is safer for a calculator).
+App type: App, Paid (one-time, $3.99 base price). Play does not let a free app become paid later, so set Paid at creation. Needs a merchant/payments profile.
+Prices: set US explicitly; let other markets convert automatically, then review UK, CA, AU.
+Target markets: start with English-speaking countries (US, CA, UK, AU, IE, NZ, SG).
+
+Content rating (IARC): violence, sexual content, language, drugs, gambling: all "No". User interaction / sharing: "No". Digital purchases: "No" (no in-app purchases).
+Data safety: collects no data; shares no data; nothing to encrypt in transit (no network); data deletion: uninstalling removes all data.
+Ads: No. Target age: 13+ or 18+ (not a children's app).
+Permissions: none requested (release manifest has no INTERNET).
+Privacy policy URL: https://dev-lesser.github.io/93studio/privacy/lastx.html (open after GitHub Pages deploys and check it loads)
+Account/login: none, so no app-access instructions needed.

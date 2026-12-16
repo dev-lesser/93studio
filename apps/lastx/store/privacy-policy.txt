@@ -1,0 +1,13 @@
+LASTx Privacy Policy (draft)
+Effective: 2026-12-12
+Developer: 93studio (Contact: mindful.kit.app@gmail.com)
+
+1. Data we collect: LASTx collects no personal data. There is no sign-up or login.
+2. Where your data lives: Your stack, registers, finance values and settings are stored only on your device. They are never sent to the developer or any third party.
+3. Internet: The app does not request the internet permission and contains no ads, analytics, crash reporting or tracking.
+4. Backup: Android may include the app's local data in your own Google backup, under your Google account's settings. The developer cannot see it.
+5. Copy and paste: When you copy a number, it goes to your device clipboard. You decide where to paste it.
+6. Deleting data: Uninstalling the app removes its data from your device.
+7. Children: The app does not knowingly collect data from anyone, including children.
+8. Disclaimer: Results are for reference only. Check important figures before relying on them. LASTx is not affiliated with any calculator maker.
+9. Changes: If this policy changes, this document is updated with a new effective date.

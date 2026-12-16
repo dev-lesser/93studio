@@ -1,0 +1,39 @@
+LASTx ASO + AEO review (English, Google Play, US first). Updated 2026-12-16 for the finance + engineering build.
+
+Not measured: search volume, ranking, install numbers. Keywords below are estimates. After launch, replace them with Play Console "Search terms".
+
+1. Who the listing speaks to
+The gap from research: the leading Play RPN app (an engineering-style RPN calculator) shows ads again after a paid ad removal and asks for payment again after a phone change; the other options are old or crash. Those people are engineers as much as finance users, so the listing now covers both:
+- Finance: loan brokers, accountants, CFA candidates (TVM, cash flows, AMORT, dates, depreciation, statistics).
+- Engineering: electrical, civil, surveying (ENG notation, polar/rectangular, hyperbolics, degrees-minutes-seconds, roots, MOD).
+Persona reviews on this build: 5 of 6 would pay $3.99 (the software engineer wants a programmer mode first).
+
+2. Where each strength shows
+- Pay once / no ads / no tracking / free reinstall on a new phone: short description, first paragraph, "Pay once", screenshot 2, feature graphic.
+- Whole stack visible, real RPN: first paragraph, "What is an RPN calculator?", screenshot 1.
+- Finance depth: "Finance mode", screenshots 3 and 4.
+- Statistics: section + screenshot 5.
+- Engineering: section + screenshot 6, feature graphic headline.
+- No competitor names, no HP names or model numbers (Play impersonation and trademark rules).
+
+3. Keywords (estimates)
+Head: rpn calculator, rpn, financial calculator, scientific calculator.
+Long tail: loan payment calculator, tvm calculator, npv irr calculator, cash flow calculator, amortization calculator, engineering calculator, eng notation, polar rectangular conversion, degrees minutes seconds calculator, reverse polish notation.
+Avoided on purpose: "12C", "HP", "CFA" in the title, "best", "#1", "free", price words, emoji.
+Title "LASTx: RPN Calculator" (21/30): the head term both audiences search, in the highest-weight field. Finance and engineering terms go to the short description (70/80) and the full description, so fields add terms instead of repeating.
+
+4. AEO (search assistants and AI overviews)
+- Opens with a one-sentence definition (what it is, for whom), then a plain "What is an RPN calculator?" answer with the 3 ENTER 4 + example.
+- Short factual lines (no ads, no internet permission, pay once, reinstall free) are easy to quote and true in the build: the release manifest has no INTERNET permission.
+- Keep claims in sync with the app. If a permission or SDK is ever added, edit the listing and the privacy policy first.
+
+5. Creatives (en-US, 1080x1920, generated from the app itself)
+Order: 1 stack, 2 trust, 3 loan, 4 cash flow list, 5 statistics, 6 engineering, 7 pins, 8 themes.
+Feature graphic 1024x500: "RPN calculator for finance and engineering", "Pay once. No ads. No tracking.", stack crop.
+Experiments (one change at a time): screenshot 1 headline ("whole stack" vs "pay once"); screenshot 3 vs 6 in third place to see which audience converts.
+
+6. Open items before submit
+- Closed test: a new personal developer account needs 12 testers for 14 days before production.
+- Host the privacy policy (93studio GitHub Pages, docs/privacy/lastx.html) and check the URL loads.
+- Review prompt: none in the app. Ask once after a few solved problems, never on first launch.
+- Later updates people asked for: unit conversion, programmer mode (HEX/BIN, bitwise), complex numbers, bonds (PRICE/YTM).
