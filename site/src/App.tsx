@@ -118,6 +118,26 @@ function Wolha() {
   );
 }
 
+function Lastx() {
+  return (
+    <Reveal className="band band-lastx" id="lastx" delay={240}>
+      <VStack gap={6} padding={8} justify="between" height="100%">
+        <VStack gap={5}>
+          <AppHeader name="lastx" />
+          <VStack gap={2}>
+            <Heading level={3} type="display-3" color="inherit">LASTx</Heading>
+            <Text type="large" color="inherit" textWrap="balance">
+              An RPN financial and scientific calculator.
+            </Text>
+          </VStack>
+          <Text className="sub" color="inherit" textWrap="pretty">TVM, amortization, NPV and IRR on a four-level stack. Pay once, no ads.</Text>
+        </VStack>
+        <Link className="bandlink" href="./privacy/lastx.html" type="inherit">Privacy policy</Link>
+      </VStack>
+    </Reveal>
+  );
+}
+
 function Apps() {
   return (
     <VStack gap={6} paddingBlock={10} id="apps">
@@ -127,6 +147,7 @@ function Apps() {
         <Grid width="100%" columns={{minWidth: 320, repeat: 'fit'}} gap={4}>
           <Evencheck />
           <Wolha />
+          <Lastx />
         </Grid>
       </VStack>
     </VStack>

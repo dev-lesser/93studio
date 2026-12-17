@@ -11,6 +11,7 @@
   --app-evencheck-mint: #3fe09b;
   --app-wolha: #f4efe1;
   --app-wolha-ink: #3a3226;
+  --app-lastx: #c4361c;
 }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -22,6 +23,7 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI"
 .band-evencheck .status, .band-evencheck .bandlink { color: var(--app-evencheck-mint); }
 .band-evencheck .icon { outline: 1px solid rgba(255, 255, 255, .22); outline-offset: -1px; }
 .band-wolha { background: var(--app-wolha); color: var(--app-wolha-ink); }
+.band-lastx { background: var(--app-lastx); color: #fff; }
 .band .sub { opacity: .72; }
 .numeral { font-weight: 700; letter-spacing: -0.045em; line-height: .9; font-variant-numeric: tabular-nums; }
 .phone { width: min(100%, 280px); border: 7px solid #0e1a30; border-radius: 34px; overflow: hidden; background: #f5f6f8; box-shadow: 0 30px 60px -20px rgba(8, 16, 36, .55); }
