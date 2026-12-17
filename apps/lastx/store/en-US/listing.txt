@@ -1,36 +1,38 @@
 Play Console > Store listing > English (United States) en-US
 Target: English-speaking markets (US first). Audience: people who already use RPN calculators daily, in finance (loans, cash flows, accounting, CFA study) and engineering (electrical, civil, surveying). Name checked on Play and the web (no app or trademark found); USPTO not searched directly.
+Reviewed 2026-12-17 by three adversarial reviewers (ASO, AEO, policy and claims checked against the source).
 
-[App name] 30 chars max (21)
-LASTx: RPN Calculator
+[App name] 30 chars max (30)
+LASTx RPN Financial Calculator
 
-[Short description] 80 chars max (70)
-RPN with a 4-level stack. TVM, NPV, IRR, stats, ENG. Pay once, no ads.
+[Short description] 80 chars max (78)
+TVM, NPV, IRR, amortization + scientific & engineering keys. Pay once, no ads.
 
-[Full description] 4000 chars max (2863)
-LASTx is an RPN calculator for finance and engineering: four levels deep, ENTER first and operate second, with LAST x to bring back the number you just lost. No ads, no account, no tracking, and nothing to buy twice.
+[Full description] 4000 chars max
+LASTx is a reverse Polish notation (RPN) financial calculator that also works as a scientific and engineering calculator. Solve loans and mortgages with TVM, amortize any block of payments into interest, principal and balance, check NPV and IRR on a cash flow list, or switch to ENG notation and hyperbolics. LASTx is a paid app: no ads, no account, no tracking, and nothing to buy twice.
 
 WHAT IS AN RPN CALCULATOR?
-RPN (reverse Polish notation) means you key the numbers first, then the operation. 3 ENTER 4 + gives 7. No parentheses, no equals key. X, Y, Z and T stay on screen, so you see every lift, drop and roll.
+RPN means you key the numbers first, then the operation. 3 ENTER 4 + gives 7. No parentheses, no equals key. A four-level stack, X, Y, Z and T, stays on screen, so you see every lift, drop and roll.
 
 THE KEYS YOU EXPECT
-- ENTER, x⇄y, R↓, CLx, CHS, EEX, LAST x
+- LAST x brings back the number you just lost
+- ENTER, x⇄y, R↓, CLx, CHS, EEX
 - STO and RCL with 10 registers, including STO+, STO−, STO×, STO÷
 - The back key takes back a digit; hold it to undo the last operation
-- Exact decimal arithmetic: 1,000,000.1 − 1,000,000 is 0.1, not 0.0999999999
-- 12 significant digits; fixed, scientific or engineering display
+- Addition and subtraction are done in decimal: 1,000,000.1 − 1,000,000 is 0.1, not 0.0999999999
+- Up to 12 digits on screen; fixed, scientific or engineering display
 
-FINANCE MODE
+FINANCIAL CALCULATOR: TVM, NPV, IRR, AMORTIZATION
 Turn on finance mode and the n, i, PV, PMT, FV row appears, with tabs for finance, business, statistics and math.
-- TVM with BEG and END, 12× and 12÷, and RCL 12× / RCL 12÷ to read years and annual rate back
-- Cash flows with repeat counts, NPV and IRR. A cash flow list shows every flow above the keypad: tap one, type, ENTER. Insert a missed flow or take one out, and watch NPV and IRR update, instead of keying the whole project again
-- AMORT with interest, principal and balance, RND to cents, FIX then a digit to set the decimals
-- ∆DYS and DATE (actual and 30/360), simple interest INT on 360 and 365 days
+- TVM (time value of money) with BEG and END, 12× and 12÷, and RCL 12× / RCL 12÷ to read years and annual rate back
+- Cash flows with repeat counts, NPV (net present value) and IRR (internal rate of return). A cash flow list shows every flow above the keypad: tap one, type, ENTER. Insert a missed flow or take one out, and watch NPV and IRR update, instead of keying the whole project again
+- Loan amortization (AMORT) with interest, principal and balance, RND to cents, FIX then a digit to set the decimals
+- ∆DYS (actual and 30/360 days) and DATE, simple interest INT on 360 and 365 days
 - Depreciation: SL, SOYD, DB
-- %, ∆%, %T are pinned next to ENTER the first time you turn finance mode on
+- %, ∆% and %T are pinned next to ENTER when you first turn finance mode on
 - If an old value in a register is about to change your answer, a one-line tip says so. If n is rounded up, it shows the exact value. Tips can be turned off.
 
-ENGINEERING AND SCIENCE
+SCIENTIFIC AND ENGINEERING
 - ENG notation: exponents in steps of three (47.000e−6, 2.2000e3)
 - →P and →R polar and rectangular conversion in any quadrant
 - sinh, cosh, tanh and their inverses
@@ -49,20 +51,20 @@ BUILT FOR A PHONE, NOT A PHOTO OF A CALCULATOR
 - Copy and paste numbers with either decimal separator
 
 PAY ONCE
-One purchase. No ads, no subscription, no in-app purchases. Switching phones? Reinstall from Google Play with the same Google account and you do not pay again.
+One purchase on Google Play. No ads, no subscription, no in-app purchases. Switching Android phones? Install it again from Google Play with the same Google account and you don't pay again.
 
 PRIVATE
-No internet permission. Your numbers never leave your phone.
+No internet permission. LASTx never sends your numbers anywhere; only Android's own device backup, if you use it, can copy them.
 
-LASTx is an independent app, not affiliated with any calculator maker. Results are for reference; check important figures before you rely on them.
+LASTx is an independent app by 93 Studio, not affiliated with any calculator maker. Results are for reference; check important figures before you rely on them.
 
-[Screenshots] en-US/screenshots, in this order
-01-stack  The RPN calculator that shows the whole stack.
-02-trust  Pay once. That is it.
-03-loan   Loan payments in seconds.
-04-cashflows  Cash flows you can see and fix.
-05-stats  Statistics and forecasts.
-06-eng    Engineering keys, too.
-07-pins   Pin your favorite keys.
-08-themes Your calculator, your look.
+[Screenshots] en-US/screenshots, upload in this order (value and workflow first)
+1. 01-stack      The RPN calculator that shows the whole stack.
+2. 03-loan       Loan payments in seconds.
+3. 04-cashflows  Cash flows you can see and fix.
+4. 06-eng        Engineering keys, too.
+5. 02-trust      Pay once. That's it.
+6. 05-stats      Statistics and forecasts.
+7. 07-pins       Pin your favorite keys.
+8. 08-themes     Your calculator, your look.
 Feature graphic: en-US/feature-graphic-1024x500.png
