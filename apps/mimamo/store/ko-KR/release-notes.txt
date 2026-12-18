@@ -1,0 +1,7 @@
+Release notes > ko-KR > version 1.0.0 (1)
+
+[Google Play: What's new in this release] 500 max (now 88)
+첫 버전이에요. 가족마다 체온, 증상, 약 먹인 시간을 기록하고, 체온 그래프를 보고, 병원에 보여줄 요약을 보낼 수 있어요. 기록은 휴대폰 안에만 저장돼요.
+
+[App Store: What's New] 4000 max
+App Store Connect does not ask for this on the first version. Use the same text from the next update on.

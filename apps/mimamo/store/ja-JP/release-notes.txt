@@ -1,0 +1,7 @@
+Release notes > ja-JP > version 1.0.0 (1)
+
+[Google Play: What's new in this release] 500 max (now 70)
+最初のバージョンです。家族ごとに体温・症状・服薬を記録し、体温グラフを確認して、受診用のまとめを送れます。記録は端末の中だけに保存されます。
+
+[App Store: What's New] 4000 max
+App Store Connect does not ask for this on the first version. Use the same text from the next update on.
