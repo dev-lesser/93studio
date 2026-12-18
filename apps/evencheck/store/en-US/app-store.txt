@@ -25,7 +25,7 @@ https://dev-lesser.github.io/93studio/evencheck/privacy.html
 [Category]
 Primary: Finance. Secondary: Productivity.
 
-[Screenshots] 6.9-inch iPhone, 1320 x 2868: ios-6.9/01..05
+[Screenshots] Dynamic Island iPhone slot, 1206 x 2622: ios-6.3/01..05 (uploaded 2026-12-18)
 Made with: flutter test test_store --update-goldens --dart-define=IOS=true
 (in the evencheck repo), then JPEG.
 
@@ -97,3 +97,10 @@ Free, with the in-app purchase above. All countries.
 
 [Still blocked by 통신판매업 신고]
 - Paid Apps agreement, then create the in-app purchase unlock_accounts and attach it to the version.
+- EU trader status (Digital Services Act) under App compliance, so the app can be sold in the EU.
+
+[Availability]
+174 countries and regions; China mainland left out (needs ICP and other filings).
+
+[Release]
+Manual release after approval.
