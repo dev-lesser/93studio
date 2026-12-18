@@ -5,19 +5,19 @@ App Store Connect > en-US
 [App name] 30 max (now 28)
 Mimamo: Fever & Dose Tracker
 
-[Subtitle] 30 max (now 29)
-Fever, symptom & medicine log
+[Subtitle] 30 max (now 30)
+Kids temperature & symptom log
 
-[Keywords] 100 max (now 92)
-temperature,baby,kids,child,toddler,family,sick,cold,flu,cough,diary,journal,chart,pediatric
+[Keywords] 100 max (now 96)
+baby,child,toddler,infant,family,sick,medicine,medication,ibuprofen,acetaminophen,cold,flu,diary
 
-[Promotional text] 170 max (now 149)
-A simple log for fever days: temperature, symptoms and doses for each family member, kept on your phone. Pay once. No ads, no login, no subscription.
+[Promotional text] 170 max (now 160)
+Log your child's temperature, symptoms and every dose in a few taps, and see the time since the last dose. One-time purchase. No ads, no login, no subscription.
 
-[Description] 4000 max (now 1981)
-Mimamo is a log, not a thermometer: you enter the reading from your own thermometer, and it keeps every temperature, symptom and dose in one place.
+[Description] 4000 max (now 2058)
+Mimamo is a fever, symptom and medicine log for parents and caregivers. You type in the reading from your own thermometer; the app does not measure temperature or recommend doses. No login, no ads, one-time purchase, and your records stay on your iPhone.
 
-When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo is a simple fever and medicine log for your family: record temperature, symptoms and doses in a few taps and see it all at a glance. Add parents, grandparents and kids, and keep each person's log separate.
+When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo lets you record temperature, symptoms and doses in a few taps and see it all at a glance. Add parents, grandparents and kids, and keep each person's log separate.
 
 WHEN IT HELPS
 - Tracking a child's fever as it rises and falls
@@ -26,29 +26,29 @@ WHEN IT HELPS
 - Keeping parents and caregivers on the same page (share a summary)
 
 NO LOGIN, NO ADS
-Open the app and start. Your records stay on your phone and are never sent to a server. There are no ads.
+Open the app and start. There is no account and no ads. Mimamo has no server and never sends your records anywhere.
 
 TEMPERATURE LOG
 Tap + and - to match the thermometer reading, then save. Hold to change quickly. Works in Celsius and Fahrenheit.
 
 SYMPTOM LOG
-Log cough, runny nose, sore throat, headache, stomachache, vomiting, diarrhea, rash and more with mild, moderate or severe. Add your own.
+Log cough, runny nose, sore throat, headache, stomachache, vomiting, diarrhea, rash and more as mild, moderate or severe. Add your own.
 
 DOSE LOG AND TIME SINCE LAST DOSE
-Tap once after giving a medicine. See how many hours and minutes have passed since the last dose. Hold the button to log an earlier time. Add your own medicine names and reorder them.
+Tap once after giving a medicine. See how many hours and minutes have passed since the last dose of each medicine. Hold the button to log an earlier time. Add your own medicine names and reorder them.
 
 FEVER CHART
 View 24-hour, 3-day or 7-day charts with markers for when medicine was given.
 
 CLINIC SUMMARY
-Send a text or image summary of temperature, symptoms and doses for any period, or export your log file.
+Share a text or image summary of temperatures, symptoms and doses from the last 24 hours, 3 days or 7 days.
 
 FOR THE WHOLE FAMILY
-Add several people and keep each person's log separate.
+Add several people and keep each person's log and medicine list separate.
 
 Available in English, Korean and Japanese.
 
 ONE-TIME PURCHASE
-Pay once. No subscription, no ads, no in-app purchases, no account. Future updates are included. Your records stay on your phone.
+Pay once. No subscription, no ads, no in-app purchases, no account. Future updates are included.
 
 Mimamo is a logging tool. It does not diagnose, treat or recommend doses. Ask a doctor or pharmacist about medical decisions.
