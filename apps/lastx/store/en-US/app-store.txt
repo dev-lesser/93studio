@@ -1,0 +1,89 @@
+App Store Connect > en-US
+Target: English-speaking markets (US first), same audience as the Play listing. No calculator maker names or model numbers anywhere.
+
+(Keywords: comma separated, no spaces. Do not repeat words from the name or subtitle)
+
+[App name] 30 max (now 30)
+LASTx RPN Financial Calculator
+
+[Subtitle] 30 max (now 27)
+TVM, NPV, IRR & engineering
+
+[Keywords] 100 max (now 98)
+amortization,mortgage,loan,cashflow,business,scientific,reverse,polish,notation,stack,cfa,interest
+
+[Promotional text] 170 max (now 149)
+Key the numbers, then the operation. See the whole stack, solve loans with TVM, check NPV and IRR on a cash flow list you can edit. Pay once, no ads.
+
+(App Store rejects combining marks such as x̂; write x-hat)
+
+[Description] 4000 max (now 3317)
+LASTx is a reverse Polish notation (RPN) financial calculator that also works as a scientific and engineering calculator. Solve loans and mortgages with TVM, amortize any block of payments into interest, principal and balance, check NPV and IRR on a cash flow list, or switch to ENG notation and hyperbolics. LASTx is a paid app: no ads, no account, no tracking, and nothing to buy twice.
+
+WHAT IS AN RPN CALCULATOR?
+RPN means you key the numbers first, then the operation. 3 ENTER 4 + gives 7. No parentheses, no equals key. A four-level stack, X, Y, Z and T, stays on screen, so you see every lift, drop and roll.
+
+THE KEYS YOU EXPECT
+- LAST x brings back the number you just lost
+- ENTER, x⇄y, R↓, CLx, CHS, EEX
+- STO and RCL with 10 registers, including STO+, STO−, STO×, STO÷
+- The back key takes back a digit; hold it to undo the last operation
+- Addition and subtraction are done in decimal: 1,000,000.1 − 1,000,000 is 0.1, not 0.0999999999
+- Up to 12 digits on screen; fixed, scientific or engineering display
+
+FINANCIAL CALCULATOR: TVM, NPV, IRR, AMORTIZATION
+Turn on finance mode and the n, i, PV, PMT, FV row appears, with tabs for finance, business, statistics and math.
+- TVM (time value of money) with BEG and END, 12× and 12÷, and RCL 12× / RCL 12÷ to read years and annual rate back
+- Cash flows with repeat counts, NPV (net present value) and IRR (internal rate of return). A cash flow list shows every flow above the keypad: tap one, type, ENTER. Insert a missed flow or take one out, and watch NPV and IRR update, instead of keying the whole project again
+- Loan amortization (AMORT) with interest, principal and balance, RND to cents, FIX then a digit to set the decimals
+- ∆DYS (actual and 30/360 days) and DATE, simple interest INT on 360 and 365 days
+- Depreciation: SL, SOYD, DB
+- %, ∆% and %T are pinned next to ENTER when you first turn finance mode on
+- If an old value in a register is about to change your answer, a one-line tip says so. If n is rounded up, it shows the exact value. Tips can be turned off.
+
+SCIENTIFIC AND ENGINEERING
+- ENG notation: exponents in steps of three (47.000e−6, 2.2000e3)
+- →P and →R polar and rectangular conversion in any quadrant
+- sinh, cosh, tanh and their inverses
+- →H.MS, →H, H.MS+ and H.MS− for angles and times in degrees-minutes-seconds
+- Trig in degrees or radians, logs, e^x, 10^x, powers, x-th roots, factorial
+- nCr, nPr, and MOD that is exact for whole numbers
+
+STATISTICS
+- Σ+ and Σ−, mean, weighted mean, standard deviation, linear estimate ŷ,r and x-hat,r
+- Available in both finance and engineering layouts
+
+BUILT FOR A PHONE, NOT A PHOTO OF A CALCULATOR
+- Large keys, tunable haptics, left-handed layout
+- Pin up to five favorite functions next to ENTER
+- Three themes, six accent colors, three key shapes
+- Copy and paste numbers with either decimal separator
+
+PAY ONCE
+One purchase on the App Store. No ads, no subscription, no in-app purchases. New iPhone? Install it again from the App Store with the same Apple ID and you don't pay again.
+
+PRIVATE
+LASTx works fully offline and never sends your numbers anywhere. Only your own iCloud backup, if you use it, can copy them.
+
+LASTx is an independent app by 93 Studio, not affiliated with any calculator maker. Results are for reference; check important figures before you rely on them.
+
+[Support URL]
+https://dev-lesser.github.io/93studio/
+
+[Privacy policy URL]
+https://dev-lesser.github.io/93studio/privacy/lastx.html
+
+[Copyright]
+2026 93 Studio
+
+[Category]
+Primary: Utilities (same caution as Play Tools). Secondary: Finance
+
+[App privacy]
+Data not collected
+
+[Age rating]
+All answers None / No: 4+
+
+[Screenshots] en-US/ios-6.3 (1206x2622, required) and en-US/ios-6.9 (1320x2868, optional), same order as Play. JPG, no alpha
+01-stack, 03-loan, 04-cashflows, 06-eng, 02-trust, 05-stats, 07-pins, 08-themes
