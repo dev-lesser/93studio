@@ -1,8 +1,8 @@
 App Store Connect 입력 가이드 (제 판단 기준이며, 최종 응답 책임은 계정 소유자에게 있어요)
 
 빌드
-- 번들 ID: kr.studio93.mimamo, 버전 1.0.0, 빌드 1
-- 파일: ../93studio-release/mimamo/builds/ios/mimamo-1.0.0-1.ipa (Apple Distribution, 팀 WK2N5426QX)
+- 번들 ID: kr.studio93.mimamo, 버전 1.1.0, 빌드 3 (TestFlight에는 1.0.0 빌드 1, 2도 있어요)
+- 파일: ../93studio-release/mimamo/builds/ios/mimamo-1.1.0-3.ipa (Apple Distribution, 팀 WK2N5426QX)
 - 업로드: Transporter 앱에 IPA를 끌어다 놓거나 Xcode Organizer에서 올려요. dSYMs zip은 같은 폴더에 있어요.
 - 수출 규정(암호화): 앱이 Info.plist에 ITSAppUsesNonExemptEncryption = NO를 넣어서 질문이 나오지 않아요. 나오면 "암호화 사용 안 함"을 골라요.
 
@@ -20,7 +20,7 @@ App Store Connect 입력 가이드 (제 판단 기준이며, 최종 응답 책�
 - 한국 판매에 사업자·통신판매업 정보를 Apple도 요구하는지는 확인하지 못했어요. 계약 화면 안내를 따르세요.
 
 가격 및 사용 가능 여부
-- 가격: 0.99 USD 가격대. 다른 나라는 Apple 자동 환산을 기본으로 두고 한국, 일본 가격만 확인해요.
+- 가격: 1.99 USD 가격대. 다른 나라는 Apple 자동 환산을 기본으로 두고 한국, 일본 가격만 확인해요.
 - 판매 국가: 한국, 일본, 미국부터 (Play와 같게). 나중에 늘릴 수 있어요.
 - 앱 내 구입: 없음
 
