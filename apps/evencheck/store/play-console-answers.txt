@@ -5,7 +5,7 @@ Play Console 입력 가이드 - Evencheck (kr.studio93.evencheck). 제 판단 �
 스토어 등록정보: en-US/listing.txt, 앱 아이콘 app-icon-512.png (32비트 PNG), 그래픽 이미지 en-US/feature-graphic-1024x500.jpg, 휴대전화 스크린샷 en-US/screenshots/01-home, 02-tick, 03-matched, 04-difference, 05-add (.jpg, 1080x2160)
 개인정보처리방침 URL: https://dev-lesser.github.io/93studio/evencheck/privacy.html (내용을 privacy-policy.txt와 맞춘 뒤 열리는지 확인)
 앱 서명: Play App Signing 사용. 업로드 키는 93studio-release/evencheck/keys/ (저장소에는 없음)
-올릴 파일: 93studio-release/evencheck/builds/prod/evencheck-0.1.0-1.aab (버전 0.1.0, 코드 1)
+올릴 파일: 93studio-release/evencheck/builds/android/evencheck-0.1.0-1.aab (버전 0.1.0, 코드 1)
 인앱 상품: 일회성(비소모성) 관리형 상품 unlock_accounts, US $4.99. 스토어 문구의 가격과 같아야 해요.
   순서: AAB를 트랙에 먼저 올리고 결제 프로필이 있어야 상품을 만들 수 있어요.
   테스터 결제: 설정 > 라이선스 테스트에 테스터를 넣지 않으면 실제로 청구돼요.
