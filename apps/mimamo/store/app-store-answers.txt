@@ -1,0 +1,57 @@
+App Store Connect 입력 가이드 (제 판단 기준이며, 최종 응답 책임은 계정 소유자에게 있어요)
+
+빌드
+- 번들 ID: kr.studio93.mimamo, 버전 1.0.0, 빌드 1
+- 파일: ../93studio-release/mimamo/builds/ios/mimamo-1.0.0-1.ipa (Apple Distribution, 팀 WK2N5426QX)
+- 업로드: Transporter 앱에 IPA를 끌어다 놓거나 Xcode Organizer에서 올려요. dSYMs zip은 같은 폴더에 있어요.
+- 수출 규정(암호화): 앱이 Info.plist에 ITSAppUsesNonExemptEncryption = NO를 넣어서 질문이 나오지 않아요. 나오면 "암호화 사용 안 함"을 골라요.
+
+새 앱 만들기 (나의 앱 > +)
+- 플랫폼: iOS
+- 이름: Mimamo: Fever & Dose Tracker (언어별 이름은 각 app-store.txt)
+- 기본 언어: 영어(미국)
+- 번들 ID: kr.studio93.mimamo (목록에 없으면 Certificates, IDs & Profiles에서 먼저 등록. 빌드할 때 Xcode 자동 서명이 만들었으면 이미 있어요)
+- SKU: mimamo-ios (내부용, 바꿀 수 없어요)
+- 사용자 액세스: 전체 액세스
+
+유료 앱 계약 (먼저 확인)
+- 비즈니스(계약) 탭에서 "유료 앱(Paid Apps)" 계약이 활성이어야 유료로 판매할 수 있어요. 은행 계좌와 세금 정보가 필요해요.
+- flickward는 무료라 이 계약이 없어도 됐어요. 활성 상태인지 확인하세요.
+- 한국 판매에 사업자·통신판매업 정보를 Apple도 요구하는지는 확인하지 못했어요. 계약 화면 안내를 따르세요.
+
+가격 및 사용 가능 여부
+- 가격: 0.99 USD 가격대. 다른 나라는 Apple 자동 환산을 기본으로 두고 한국, 일본 가격만 확인해요.
+- 판매 국가: 한국, 일본, 미국부터 (Play와 같게). 나중에 늘릴 수 있어요.
+- 앱 내 구입: 없음
+
+앱 정보
+- 카테고리: 기본 건강 및 피트니스, 보조 라이프스타일. "의료"는 심사가 까다로워져서 피해요(Play도 건강 및 피트니스).
+- 콘텐츠 권한: 제3자 콘텐츠 없음
+- 연령 등급 설문: 모두 "없음". 의료·치료 정보도 "없음"(기록만 하고 정보나 조언을 주지 않아요). 예상 4+
+- 저작권: 2026 93studio
+
+앱 개인정보 보호 (개인정보 라벨)
+- 개인정보 처리방침 URL: https://dev-lesser.github.io/93studio/mimamo/privacy.html
+- 데이터 수집: "데이터를 수집하지 않음"
+  - 기록은 기기 안에만 있고 서버, 분석, 광고, 추적이 없어요.
+  - 설정의 "의견 보내기"는 앱 밖 브라우저에서 Google 설문지를 열어요. 앱이 직접 모으는 데이터가 아니라서 라벨 대상이 아니라고 판단했어요.
+
+버전 정보 (1.0)
+- 스크린샷: 각 언어 폴더의 ios-6.9 (1320x2868) 5장. 6.9인치만 올리면 작은 화면은 자동으로 줄여 써요. ios-6.3 (1206x2622)는 따로 올리고 싶을 때 써요.
+- 프로모션 텍스트, 설명, 키워드, 부제: 각 언어의 app-store.txt
+- 지원 URL: https://dev-lesser.github.io/93studio/ (홈페이지에 앱 소개와 연락처가 있어요)
+- 마케팅 URL: 비워 둬요
+- 버전 1.0의 새로운 기능: 첫 버전은 입력란이 없어요. release-notes.txt 참고
+- 앱 심사용 로그인 정보: 필요 없음 (로그인 없음)
+- 출시 방식: 수동 출시 추천 (승인 뒤 Play와 날짜를 맞추기 쉬워요)
+
+앱 심사 메모 (Notes, 영어로 그대로 붙여 넣기)
+Mimamo is a personal log for fever days. There is no login and no network access; all records stay on the device.
+How to test: open the app and finish the short tutorial, tap "Temp" to log a temperature, use "Symptom" and "Log dose" on the home screen, then open "History" and "Doctor summary" to share a text or image summary.
+The app does not measure temperature, diagnose, treat or recommend doses. Users type in the reading from their own thermometer. The doctor summary and the store description both state that the app is for tracking only.
+It is a one-time paid app with no ads, subscriptions or in-app purchases.
+
+심사 거절 위험과 대응
+- 1.4.1 의료 앱: "체온을 재 준다"로 보이면 거절돼요. 설명 첫 문장과 심사 메모에 기록 앱이라고 적었어요.
+- 2.3.3 스크린샷: 실제 iOS 앱 화면이어야 해요. 안드로이드 캡처(1080x1920)는 쓰지 않아요.
+- 4.2 최소 기능: 기능 설명을 심사 메모에 적어 둬서 대응해요.
