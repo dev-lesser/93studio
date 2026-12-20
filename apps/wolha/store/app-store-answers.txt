@@ -1,0 +1,91 @@
+App Store Connect 입력 가이드 (월하, v0.5.0, 한국만 출시)
+
+문구 원본: ko-KR/app-store.txt (이름, 부제, 키워드, 프로모션 텍스트, 설명)
+Play 문구: ko-KR/listing.txt. 기능 이름과 크레딧 값은 두 파일이 같다.
+값은 월하 저장소 코드(lib/domain/credits.dart, lib/domain/people.dart, lib/domain/topic.dart, lib/services/services.dart)와
+서버 개인정보 처리방침(server/app/legal/privacy.html)에서 확인했다(2026-12-20).
+
+앱 정보
+- 이름: 월하: 사주·궁합·오늘의 운세 (Apple ID 6849767362, SKU wolha, 번들 com.wolha.wolha, 기본 언어 한국어)
+- 부제: ko-KR/app-store.txt
+- 카테고리: 기본 라이프스타일, 보조 엔터테인먼트 (Play도 라이프스타일)
+- 콘텐츠 권한: 제3자 콘텐츠 없음
+- 저작권: 2026 93studio
+- 개인정보 처리방침 URL: https://wolha-prod-api-452028974111.asia-northeast3.run.app/legal/privacy
+- 지원 URL: https://dev-lesser.github.io/93studio/ (월하 쪽이 없으면 홈페이지 첫 화면. 연락처가 보여야 한다)
+- 마케팅 URL: 비워 둔다
+
+가격 및 사용 가능 여부
+- 앱 가격: 무료 (앱 내 구입 있음)
+- 판매 국가: 대한민국 하나
+- 한국 법 준수 정보(사업자등록번호, 이메일, 전화)는 비즈니스 > 계약 > 준수에서 넣는다. 제품 페이지에 그대로 보인다.
+- 통신판매업 신고(2027-01 예정) 전에는 돈을 받는 이 앱을 심사에 내지 않는다(STORE-STATUS.md).
+
+연령 등급 설문 (2025년 새 설문 기준)
+- 폭력, 공포, 성적 내용, 노출, 욕설, 약물·술·담배, 도박(모의 도박 포함), 경품·현금 보상: 모두 없음
+- 의료 또는 건강 정보: 없음. 운세는 건강 조언이 아니고, 설명에 전문가와 상의하라고 적었다
+- 사용자 생성 콘텐츠 공유, 메시지·채팅, 제한 없는 웹 접근: 없음 (문의하기는 운영자에게만 간다. 약관 링크는 바깥 브라우저로 연다)
+- 광고: 없음
+- 결과는 4+로 나온다. 약관은 만 14세 이상 가입이라, 맞추려면 "연령 등급 직접 높이기"로 13+를 고른다. 권장: 13+ (Play 타겟층 13세 이상과 맞음)
+
+앱 개인정보 보호 (개인정보 라벨)
+- 추적(Tracking): 안 함. 광고 식별자(IDFA)를 쓰지 않고 다른 회사 데이터와 합치지 않는다. ATT 창도 없다.
+- 모든 항목: "사용자에게 연결됨" 예, "추적 목적" 아니요.
+
+| 데이터 유형 | 무엇 | 목적 |
+| --- | --- | --- |
+| 연락처 정보 > 이름 | 이름 또는 닉네임 | 앱 기능 |
+| 연락처 정보 > 이메일 주소 | Google 로그인 이메일, 문의 답장 메일 (Apple 로그인은 이름 범위만 요청하고 이메일은 받지 않는다) | 앱 기능 |
+| 사용자 콘텐츠 > 고객 지원 | 문의 종류와 내용 | 앱 기능 |
+| 사용자 콘텐츠 > 기타 사용자 콘텐츠 | 내 정보(성별, 생년월일, 양력·음력, 태어난 시각), 내 사람들(별명, 관계, 생년월일) | 앱 기능 |
+| 식별자 > 사용자 ID | 로그인 계정 식별자 | 앱 기능 |
+| 식별자 > 기기 ID | 푸시 알림 토큰(Firebase Cloud Messaging) | 앱 기능 |
+| 구입 항목 > 구입 내역 | 크레딧 구매·사용 기록, 거래 식별값 | 앱 기능 |
+| 사용 데이터 > 제품 상호작용 | 출석 기록, 연 해설, 알림 설정 | 앱 기능 |
+
+- 넣지 않는 것: 위치, 연락처(주소록), 건강, 금융 정보(카드 번호는 Apple이 처리), 검색·방문 기록, 진단(충돌 수집 SDK 없음), 광고 데이터.
+- Supabase, Google Cloud Run, Gemini(Google)는 처리를 맡긴 곳이다. 라벨은 "수집"으로만 답한다.
+- iOS는 Android ID를 보내지 않는다(가입 선물 중복 방지는 로그인 계정으로만 본다).
+
+버전 정보 (0.5.0)
+- 스크린샷: ko-KR/ios-6.9 (1320x2868) 8장, ko-KR/ios-6.5 (1284x2778) 8장. 6.9인치가 있으면 작은 화면은 그것을 줄여 쓴다.
+- 프로모션 텍스트, 설명, 키워드: ko-KR/app-store.txt
+- 새로운 기능: 첫 버전이라 입력란이 없다
+- 앱 심사용 로그인 정보: "로그인 필요" 끔. 아래 심사 메모처럼 Sign in with Apple로 들어간다. (Apple이 데모 계정을 꼭 달라고 하면 그때 리뷰용 Apple 계정이 아니라 테스트용 Google 계정을 따로 만들어 준다)
+- 출시 방식: 수동 출시 (Play 프로덕션과 날짜를 맞춘다)
+- 인앱 구입: 이 버전 페이지의 "앱 내 구입 및 구독"에 credit_1, credit_5, credit_10을 붙인다. 첫 인앱 상품은 앱 버전과 같이 심사받는다.
+
+앱 심사 메모 (Notes, 영어로 그대로 붙여 넣기)
+Wolha is a Korean saju (Four Pillars of Destiny) app. The server calculates the user's birth chart from their birth date and time with fixed rules (stems, branches, five elements, daily and yearly cycles). An AI model only writes the explanation text from those calculated values. Names, emails and birth dates are not sent to the AI.
+
+What makes it more than a generic fortune app: each user and each person they add gets one of 60 pixel-art animal characters from their day pillar; the "People" tab keeps up to 20 family members and friends and shows today's score between two people and the next 7 days; weekly readings by area, a 12-month reading for 2027, and topic readings (reunion, marriage, job change, exams, moving, etc.) are all computed from the chart.
+
+How to sign in: tap "Apple로 계속하기" (Sign in with Apple) on the first screen and use any Apple Account. Google sign-in is also offered. Enter a name, gender and birth date (birth time can be "unknown"). Today's fortune and My saju open for free.
+
+Credits: every new account gets 3 free credits, so you can open paid readings without buying. If the balance shows 0 (for example the same Apple Account was used before), please contact us and we will add credits to that account. Example: on the Today (오늘) tab tap an area such as "연애" and open this week's reading (1 credit). In-app purchases are consumable credit packs: credit_1, credit_5, credit_10 (내 정보 tab > 크레딧 > 충전하기). The first purchase adds 2 bonus credits. If a reading fails to generate, the credits are refunded automatically.
+
+Account deletion: My (내 정보) > 계정 삭제 deletes the account and all data at once.
+
+Content: readings are for entertainment and reflection. The app and the store description say to consult professionals for health, money or legal decisions. Users must be 14 or older (terms). No ads, no tracking, no subscriptions.
+
+인앱 구입 (소모성, App Store Connect > 앱 내 구입)
+- 표시 이름 35자, 설명 55자 안. 가격은 대한민국 기준으로 고르고 다른 나라는 판매하지 않는다.
+- 가격 목록에 아래 값이 없으면 가장 가까운 값을 고르고 앱(lib/services/services.dart)과 서버 credit_products 값을 함께 맞춘다.
+- 심사용 스크린샷: 크레딧 충전 화면(내 정보 > 크레딧 > 충전하기) 한 장을 세 상품에 같이 쓴다. 아직 없다. 앱의 "결제는 Google Play로 진행돼요" 문구를 iOS에서 App Store로 고친 빌드로 찍어 ko-KR/ios-iap-review.png로 둔다.
+
+| 상품 ID | 참조 이름 | 가격 | 표시 이름 | 설명 |
+| --- | --- | --- | --- | --- |
+| credit_1 | Credit 1 | ₩1,900 | 크레딧 1개 | 이번 주 영역별 해설 한 번을 열 수 있어요 |
+| credit_5 | Credit 5 | ₩7,900 | 크레딧 5개 | 2027년 신년운세 한 번이나 해설 다섯 번을 열어요 |
+| credit_10 | Credit 10 | ₩12,900 | 크레딧 10개 | 주간 해설이면 열 번, 다른 해설은 골라 열어요 |
+
+- 심사 메모(상품마다): Consumable credits used to open readings inside the app. Credits are stored on our server and restored on sign-in to the same account.
+
+심사 거절 위험과 대응
+- 4.3(b) 포화 카테고리: Apple 가이드라인이 운세(fortune telling) 앱을 직접 이름 짓는다. 심사 메모 둘째 문단과 스크린샷 1~4장(일주 캐릭터, 내 사람들, 둘 사이 점수)으로 남과 다른 점을 먼저 보여 준다.
+- 5.1.1(v) 로그인 강제: 계정 기반 기능(크레딧, 내 사람들 동기화, 기기 바꿔도 남는 해설)이 있어 로그인이 필요하다고 본다. 거절되면 로그인 없이 오늘의 운세를 보여 주는 길을 검토한다.
+- 제출 전 확인: promotions.welcome이 켜져 있는지 본다(꺼져 있으면 심사자가 크레딧 0으로 시작한다).
+- 5.1.1 개인정보 처리방침: 지금 방침은 Google 로그인, Google Play 결제, Android ID만 적었다. Apple 로그인, App Store 결제를 넣고 Android ID는 Android에만 해당한다고 고친 뒤 제출한다. (월하 저장소 server/app/legal/privacy.html)
+- 2.3.10 다른 플랫폼 언급: App Store 설명에 Android, Google Play를 쓰지 않았다. "Google 계정으로 로그인"만 적었다.
+- 3.1.1 결제: 크레딧은 App Store 인앱 구입으로만 판다. 앱 안에 바깥 결제 링크가 없다.
+- 2.3.3 스크린샷: 실제 iOS 앱 화면(iPhone 18 Pro Max 시뮬레이터, 오프라인 데모 빌드, 서연 1994-05-12 진시)으로 찍었다. make_screens.py가 원본에 문구를 얹는다. 상태 막대는 9:41로 맞췄고 Dynamic Island와 "◀ Safari" 표시만 지웠다.
