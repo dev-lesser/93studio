@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "apps": {
+    "wolha": {
+      "android": {"latest": "0.4.1", "min": "0.4.1", "url": "https://play.google.com/store/apps/details?id=com.wolha.wolha"}
+    },
+    "evencheck": {
+      "android": {"latest": "0.1.5", "min": "0.1.5", "url": "https://play.google.com/store/apps/details?id=kr.studio93.evencheck"},
+      "ios": {"latest": "0.1.5", "min": "0.1.5", "url": "https://apps.apple.com/app/id6849089992"}
+    },
+    "mimamo": {
+      "android": {"latest": "1.1.0", "min": "1.1.0", "url": "https://play.google.com/store/apps/details?id=kr.studio93.mimamo.app"},
+      "ios": {"latest": "1.1.0", "min": "1.1.0", "url": "https://apps.apple.com/app/id6849092056"}
+    },
+    "lastx": {
+      "android": {"latest": "0.1.1", "min": "0.1.1", "url": "https://play.google.com/store/apps/details?id=kr.studio93.lastx"},
+      "ios": {"latest": "0.1.1", "min": "0.1.1", "url": "https://apps.apple.com/app/id6849078279"}
+    },
+    "flickward": {
+      "android": {"latest": "0.2.1", "min": "0.2.1", "url": "https://play.google.com/store/apps/details?id=kr.studio93.flickward"},
+      "ios": {"latest": "0.2.1", "min": "0.2.1", "url": "https://apps.apple.com/app/id6849032295"}
+    }
+  }
+}

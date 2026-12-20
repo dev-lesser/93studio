@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "apps": {
+    "wolha": {
+      "android": {
+        "latest": "9.9.9",
+        "min": "0.4.1",
+        "url": "https://play.google.com/store/apps/details?id=com.wolha.wolha"
+      }
+    },
+    "evencheck": {
+      "android": {
+        "latest": "9.9.9",
+        "min": "0.1.5",
+        "url": "https://play.google.com/store/apps/details?id=kr.studio93.evencheck"
+      },
+      "ios": {
+        "latest": "9.9.9",
+        "min": "0.1.5",
+        "url": "https://apps.apple.com/app/id6849089992"
+      }
+    },
+    "mimamo": {
+      "android": {
+        "latest": "9.9.9",
+        "min": "1.1.0",
+        "url": "https://play.google.com/store/apps/details?id=kr.studio93.mimamo.app"
+      },
+      "ios": {
+        "latest": "9.9.9",
+        "min": "1.1.0",
+        "url": "https://apps.apple.com/app/id6849092056"
+      }
+    },
+    "lastx": {
+      "android": {
+        "latest": "9.9.9",
+        "min": "0.1.1",
+        "url": "https://play.google.com/store/apps/details?id=kr.studio93.lastx"
+      },
+      "ios": {
+        "latest": "9.9.9",
+        "min": "0.1.1",
+        "url": "https://apps.apple.com/app/id6849078279"
+      }
+    },
+    "flickward": {
+      "android": {
+        "latest": "9.9.9",
+        "min": "0.2.1",
+        "url": "https://play.google.com/store/apps/details?id=kr.studio93.flickward"
+      },
+      "ios": {
+        "latest": "9.9.9",
+        "min": "0.2.1",
+        "url": "https://apps.apple.com/app/id6849032295"
+      }
+    }
+  },
+  "note": "시험용(optional). 앱의 update.json 주소를 이 파일로 돌린 시험 빌드에서만 쓴다."
+}
