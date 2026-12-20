@@ -6,7 +6,7 @@ FlickWard: Kana Flick Typing
 [Short description] 80 characters max (now 79)
 Type Japanese kana by flick input to banish yokai swarms. For hiragana readers.
 
-[Full description] 4000 characters max (now 2398)
+[Full description] 4000 characters max (now 2428)
 FlickWard is a portrait roguelite typing defense game played with Japanese kana flick input. You type hiragana words to hold the line against swarms of yokai. Typing speed alone will not win: the allies and charms you pick decide how far you get.
 
 FlickWard is not a kana course. You should already read hiragana and know the 12-key flick layout. Words include voiced (dakuten) and small kana, and the game gets fast. If you can already flick, it doubles as flick-input practice.
@@ -29,7 +29,7 @@ Pick one of three cards between rooms. Some charms grow as you type, some give p
 Kimon, Omukade, Nue and Kotodama each have a weak element. Beat the third boss to conquer the run, then keep going: longer words, more voiced and small kana, bigger swarms.
 
 ■ Made for repeat runs
-Spend souls to unlock charms and 11 permanent upgrades. Conquering a run opens a harder rank, up to rank 10.
+Spend souls to unlock charms and 11 permanent upgrades. Conquering a run opens a harder rank, up to rank 10. Higher ranks earn more souls.
 
 ■ Daily
 One daily run with the same conditions for everyone. It opens after you beat the first boss. Play it as often as you like; souls are given for the first run each day.
