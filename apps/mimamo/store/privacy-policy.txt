@@ -1,5 +1,5 @@
 미마모 개인정보 처리방침 (초안) / ミマモ プライバシーポリシー / Mimamo Privacy Policy
-시행일 / 施行日 / Effective: 2026-12-18
+시행일 / 施行日 / Effective: 2026-12-20
 운영자 / 運営者 / Developer: 93studio  (문의 / 連絡先 / Contact: mindful.kit.app@gmail.com)
 
 [한국어]
@@ -7,7 +7,7 @@
 2. 기록 저장: 사용자가 입력한 이름(별명), 체온, 증상, 복용 기록은 사용자의 기기 안에만 저장됩니다. 개발자의 서버나 제3자에게 전송하지 않습니다.
 3. 인터넷 사용: 앱은 인터넷에 연결하지 않습니다. 광고, 분석, 추적 도구도 넣지 않았습니다.
 4. 공유: 사용자가 직접 "글자로 보내기" 또는 "이미지로 보내기"를 눌렀을 때만 기기의 공유 기능으로 내용이 전달됩니다. 어디로 보낼지는 사용자가 정합니다.
-5. 의견 보내기: 설정의 "의견 보내기"를 눌러 직접 보내는 경우에만, 사용자가 입력한 내용(이메일은 선택)을 개발자가 받습니다. 이 화면은 앱 밖의 브라우저에서 열리는 Google 설문지이며 Google의 개인정보 처리방침이 적용됩니다. 받은 내용은 답변과 앱 개선에만 쓰고, 보내지 않으면 아무것도 전송되지 않습니다.
+5. 의견 보내기: 설정의 "의견 보내기"를 누르면 기기의 메일 앱이 열립니다. 사용자가 그 메일을 직접 보낼 때만, 보낸 메일 주소와 내용, 제목에 들어간 앱 버전과 기기 종류(Android 또는 iOS)를 개발자가 받습니다. 받은 내용은 답변과 앱 개선에만 쓰고, 보내지 않으면 아무것도 전송되지 않습니다. 1.2.0 이전 버전에서는 이 버튼이 앱 밖의 브라우저에서 Google 설문지를 열며, 그 설문지에는 Google의 개인정보 처리방침이 적용됩니다.
 6. 삭제: 앱 안에서 사람의 기록을 삭제하거나 앱을 삭제하면 기기의 기록도 모두 지워집니다.
 7. 아동: 미마모는 보호자가 가족의 기록을 남기는 앱이며, 아동으로부터 직접 정보를 수집하지 않습니다.
 8. 의료 면책: 기록용 앱이며 진단이나 치료를 대신하지 않습니다.
@@ -18,7 +18,7 @@
 2. 記録の保存：入力された名前（ニックネーム）、体温、症状、服薬の記録は、お使いの端末の中にのみ保存され、開発者のサーバーや第三者には送信されません。
 3. インターネット：本アプリはインターネットに接続しません。広告、分析、トラッキングのツールも含みません。
 4. 共有：ユーザーが「テキストで送る」「画像で送る」を操作したときのみ、端末の共有機能を通じて内容が渡されます。送り先はユーザーが選びます。
-5. ご意見の送信：設定の「ご意見を送る」を操作した場合に限り、入力された内容（メールアドレスは任意）を開発者が受け取ります。この画面はアプリ外のブラウザーで開くGoogleフォームで、Googleのプライバシーポリシーが適用されます。受け取った内容は返信とアプリの改善にのみ使用し、送信しない限り何も送られません。
+5. ご意見の送信：設定の「ご意見を送る」を操作すると、端末のメールアプリが開きます。ユーザーがそのメールを送信した場合に限り、送信元のメールアドレスと本文、件名に入るアプリのバージョンと端末の種類（AndroidまたはiOS）を開発者が受け取ります。受け取った内容は返信とアプリの改善にのみ使用し、送信しない限り何も送られません。1.2.0より前のバージョンでは、このボタンはアプリ外のブラウザーでGoogleフォームを開き、そのフォームにはGoogleのプライバシーポリシーが適用されます。
 6. 削除：アプリ内で人の記録を削除するか、アプリをアンインストールすると、端末内の記録もすべて消えます。
 7. 子ども：本アプリは保護者が家族の記録を残すためのもので、子どもから直接情報を収集しません。
 8. 医療に関する免責：記録用のアプリであり、診断や治療の代わりにはなりません。
@@ -29,7 +29,7 @@
 2. Where records live: Names (nicknames), temperatures, symptoms and doses you enter are stored only on your device. They are not sent to the developer's servers or any third party.
 3. Internet: The app does not connect to the internet and contains no ads, analytics or tracking.
 4. Sharing: Content leaves the app only when you choose "Share as text" or "Share as image", through your device's share sheet. You choose the destination.
-5. Feedback: Only if you choose "Send feedback" in Settings, the developer receives what you type (email is optional). The form is a Google Form opened in your browser outside the app, and Google's privacy policy applies to it. It is used only to reply and improve the app; if you do not send feedback, nothing is sent.
+5. Feedback: "Send feedback" in Settings opens your device's mail app. Only if you send that email does the developer receive your email address, your message, and the app version and device type (Android or iOS) in the subject line. It is used only to reply and improve the app; if you do not send it, nothing is sent. In versions before 1.2.0 this button opens a Google Form in your browser outside the app, and Google's privacy policy applies to that form.
 6. Deletion: Deleting a person in the app, or uninstalling the app, removes the records from your device.
 7. Children: Mimamo is used by parents and caregivers to log family records and does not collect information directly from children.
 8. Medical disclaimer: This is a tracking app and does not replace diagnosis or treatment.
