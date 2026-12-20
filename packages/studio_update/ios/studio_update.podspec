@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'studio_update'
-  s.version          = '1.0.0'
+  s.version          = '1.1.0'
   s.summary          = 'Native store update alert for 93studio apps.'
   s.description      = <<-DESC
 Native store update alert for 93studio apps.

@@ -1,6 +1,6 @@
 name: studio_update
 description: Native store update alert shared by 93studio Flutter apps. Reads an app-versions.json whose address each app passes in.
-version: 1.0.0
+version: 1.1.0
 publish_to: none
 
 environment:

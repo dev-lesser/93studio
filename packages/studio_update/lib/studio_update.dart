@@ -41,13 +41,30 @@ int compareVersions(String a, String b) {
   return 0;
 }
 
+/// 나중에를 누른 뒤 다시 묻기까지 기다리는 시간.
+const remindAfter = Duration(days: 3);
+
+/// 나중에를 누른 기록. `버전@밀리초` 모양으로 저장한다.
+String dismissRecord(String version, DateTime at) => '$version@${at.millisecondsSinceEpoch}';
+
+bool _snoozed(String? record, String latest, DateTime now) {
+  if (record == null) return false;
+  final at = record.lastIndexOf('@');
+  if (at < 0 || record.substring(0, at) != latest) return false;
+  final ms = int.tryParse(record.substring(at + 1));
+  if (ms == null) return false;
+  return now.difference(DateTime.fromMillisecondsSinceEpoch(ms)) < remindAfter;
+}
+
 /// app-versions.json을 풀어 무엇을 띄울지 정한다. 모양이 틀리면 [UpdateDecision.none].
+/// [dismissed]는 [dismissRecord]로 남긴 값이다. 같은 latest를 [remindAfter] 안에 미뤘으면 묻지 않는다.
 UpdateDecision decide(
   Object? json, {
   required String app,
   required String platform,
   required String current,
   String? dismissed,
+  DateTime? now,
 }) {
   if (json is! Map) return UpdateDecision.none;
   final apps = json['apps'];
@@ -63,7 +80,7 @@ UpdateDecision decide(
   if (min is String && compareVersions(current, min) < 0) {
     return UpdateDecision(UpdateKind.required, latest: latest, store: store);
   }
-  if (compareVersions(current, latest) < 0 && latest != dismissed) {
+  if (compareVersions(current, latest) < 0 && !_snoozed(dismissed, latest, now ?? DateTime.now())) {
     return UpdateDecision(UpdateKind.optional, latest: latest, store: store);
   }
   return UpdateDecision.none;
@@ -162,7 +179,7 @@ Future<void> checkForUpdate({
     if (i == 1) {
       await _channel.invokeMethod<bool>('open', {'url': store});
     } else {
-      await _channel.invokeMethod<void>('setDismissed', {'version': decision.latest});
+      await _channel.invokeMethod<void>('setDismissed', {'version': dismissRecord(decision.latest, DateTime.now())});
     }
   } catch (e) {
     debugPrint('studio_update: $e');

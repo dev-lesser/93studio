@@ -24,14 +24,19 @@ void main() {
     expect(d.store.toString(), startsWith('https://play.google.com'));
   });
 
-  test('latest보다 낮으면 선택, 같은 latest를 미뤘으면 없음', () {
-    expect(decide(doc(), app: 'demo', platform: 'android', current: '1.1.0').kind, UpdateKind.optional);
-    expect(decide(doc(), app: 'demo', platform: 'android', current: '1.1.0', dismissed: '1.2.0').kind, UpdateKind.none);
+  test('latest보다 낮으면 선택, 같은 latest를 3일 안에 미뤘으면 없음', () {
+    final now = DateTime(2027, 1, 10, 12);
+    UpdateKind k(String? d) => decide(doc(), app: 'demo', platform: 'android', current: '1.1.0', dismissed: d, now: now).kind;
+    expect(k(null), UpdateKind.optional);
+    expect(k(dismissRecord('1.2.0', now.subtract(const Duration(days: 2, hours: 23)))), UpdateKind.none);
+    expect(k(dismissRecord('1.2.0', now.subtract(const Duration(days: 3)))), UpdateKind.optional);
+    expect(k(dismissRecord('1.1.5', now)), UpdateKind.optional);
+    expect(k('1.2.0'), UpdateKind.optional);
     expect(decide(doc(), app: 'demo', platform: 'android', current: '1.2.0').kind, UpdateKind.none);
   });
 
   test('미뤘어도 min 아래면 강제', () {
-    final d = decide(doc(min: '1.2.0'), app: 'demo', platform: 'android', current: '1.1.0', dismissed: '1.2.0');
+    final d = decide(doc(min: '1.2.0'), app: 'demo', platform: 'android', current: '1.1.0', dismissed: dismissRecord('1.2.0', DateTime.now()));
     expect(d.kind, UpdateKind.required);
   });
 
