@@ -12,6 +12,8 @@
   --app-wolha: #f4efe1;
   --app-wolha-ink: #3a3226;
   --app-lastx: #c4361c;
+  --app-flickward: #1d1934;
+  --app-flickward-ink: #f3ecdf;
 }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -24,6 +26,8 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI"
 .band-evencheck .icon { outline: 1px solid rgba(255, 255, 255, .22); outline-offset: -1px; }
 .band-wolha { background: var(--app-wolha); color: var(--app-wolha-ink); }
 .band-lastx { background: var(--app-lastx); color: #fff; }
+.band-flickward { background: var(--app-flickward); color: var(--app-flickward-ink); }
+.phone-flickward { border-color: #0b0815; background: #0b0815; }
 .band .sub { opacity: .72; }
 .numeral { font-weight: 700; letter-spacing: -0.045em; line-height: .9; font-variant-numeric: tabular-nums; }
 .phone { width: min(100%, 280px); border: 7px solid #0e1a30; border-radius: 34px; overflow: hidden; background: #f5f6f8; box-shadow: 0 30px 60px -20px rgba(8, 16, 36, .55); }
@@ -32,6 +36,8 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI"
 .bandlink { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
 .bandlink:focus-visible, .plain a:focus-visible { outline: 3px solid var(--studio-blue); outline-offset: 3px; border-radius: 4px; }
 .addr { font-style: normal; }
+.brand { display: inline-flex; color: var(--color-text-primary); border-radius: 6px; }
+.brand:focus-visible { outline: 3px solid var(--studio-blue); outline-offset: 4px; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 16px; top: 16px; z-index: 10; background: #fff; padding: 8px 12px; border-radius: 8px; }
 

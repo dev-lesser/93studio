@@ -5,6 +5,7 @@ import {Button} from '@astryxdesign/core/Button';
 import {Link} from '@astryxdesign/core/Link';
 import {Divider} from '@astryxdesign/core/Divider';
 import {Reveal} from './motion';
+import {Logo} from './Logo';
 
 const CONTACT_EMAIL = 'mindful.kit.app@gmail.com';
 const ADDRESS = ['3224, 26 Teheran-ro 6-gil', 'Gangnam-gu, Seoul, 06240', 'Republic of Korea'];
@@ -25,7 +26,7 @@ function AppHeader({name}: {name: string}) {
 function Header() {
   return (
     <HStack hAlign="between" vAlign="center" paddingBlock={5}>
-      <Text type="large" weight="bold">93studio</Text>
+      <a className="brand" href="./"><Logo height={32} /></a>
       <HStack gap={5} vAlign="center">
         <Link href="#apps">Apps</Link>
         <Link href="#contact">Contact</Link>
@@ -43,7 +44,7 @@ function Hero() {
         </Heading>
       </div>
       <Text className="rise" style={{['--d' as string]: '200ms'}} type="large" color="secondary" textWrap="pretty">
-        93studio develops and publishes mobile apps.
+        93studio builds software: mobile apps, games, web services and projects for clients.
       </Text>
       <HStack gap={3} className="rise" style={{['--d' as string]: '320ms'}}>
         <Button label="See our apps" variant="primary" href="#apps" />
@@ -71,6 +72,34 @@ function Mimamo() {
         <HStack hAlign="center">
           <div className="phone">
             <img src="./assets/mimamo-home.png" alt="Mimamo home screen showing the last temperature, 36.9 degrees, and two medicines with log dose buttons" width={720} height={1280} loading="lazy" />
+          </div>
+        </HStack>
+      </Grid></VStack>
+    </Reveal>
+  );
+}
+
+function Flickward() {
+  return (
+    <Reveal className="band band-flickward" id="flickward">
+      <VStack padding={8}><Grid width="100%" columns={{minWidth: 300, repeat: 'fit'}} gap={6} align="center">
+        <VStack gap={5}>
+          <AppHeader name="flickward" />
+          <VStack gap={2}>
+            <Heading level={3} type="display-3" color="inherit">FlickWard</Heading>
+            <Text type="large" color="inherit" textWrap="balance">
+              A kana flick typing defense game.
+            </Text>
+          </VStack>
+          <Text className="sub" color="inherit" textWrap="pretty">Flick Japanese kana to banish swarms of yokai. Free with ads, for players who already read hiragana.</Text>
+          <HStack gap={4}>
+            <Link className="bandlink" href="./privacy/flickward.html" type="inherit">Privacy policy</Link>
+            <Link className="bandlink" href="./licenses/flickward.html" type="inherit">Licenses</Link>
+          </HStack>
+        </VStack>
+        <HStack hAlign="center">
+          <div className="phone phone-flickward">
+            <img src="./assets/flickward-play.jpg" alt="FlickWard gameplay: a fox faces yokai swarms labeled with kana words above a 12-key flick keyboard" width={720} height={1320} loading="lazy" />
           </div>
         </HStack>
       </Grid></VStack>
@@ -144,6 +173,7 @@ function Apps() {
       <Heading level={2} type="display-2">Our apps</Heading>
       <VStack gap={4}>
         <Mimamo />
+        <Flickward />
         <Grid width="100%" columns={{minWidth: 320, repeat: 'fit'}} gap={4}>
           <Evencheck />
           <Wolha />
