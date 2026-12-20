@@ -37,3 +37,5 @@ Experiments (one change at a time): screenshot 1 headline ("whole stack" vs "pay
 - Host the privacy policy (93studio GitHub Pages, docs/privacy/lastx.html) and check the URL loads.
 - Review prompt: none in the app. Ask once after a few solved problems, never on first launch.
 - Later updates people asked for: unit conversion, programmer mode (HEX/BIN, bitwise), complex numbers, bonds (PRICE/YTM).
+
+2026-12-20 Play Console warned the short description uses price or promotion words ("Pay once, no ads"). Changed to: "Visible stack, TVM, NPV, IRR, amortization, scientific and engineering keys" (75/80). Pay-once and no-ads stay in the full description.

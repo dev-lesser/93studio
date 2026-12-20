@@ -4,22 +4,22 @@ Play Console > Store listing > English (United States) en-US
 [App name] 30 chars max (now 28)
 Mimamo: Fever & Dose Tracker
 
-[Short description] 80 chars max (now 79)
-Log fever, symptoms & doses for your family. No ads, no login, no subscription.
+[Short description] 80 chars max (now 80)
+Log your family's fever, symptoms and medicine, and see the time since each dose
 
 [Full description] 4000 chars max
 Mimamo is a fever, symptom and medicine log for parents and caregivers. You type in the reading from your own thermometer; the app does not measure temperature or recommend doses. No login, no ads, one-time purchase, and your records stay on your phone.
 
-When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo is a simple fever and medicine log for your family: record temperature, symptoms and doses in a few taps and see it all at a glance. Add parents, grandparents and kids, and keep each person's log separate.
+When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo is a simple fever tracker and medicine log for your family: record temperature, symptoms and doses in a few taps and see it all at a glance. Add parents, grandparents and kids, and keep each person's log separate.
 
 WHEN IT HELPS
-- Tracking a child's fever as it rises and falls
+- Tracking a baby's or child's fever as it rises and falls
 - Remembering when the last dose of fever reducer was given
 - Showing the pediatrician exactly when the fever started and how high it got
 - Keeping parents and caregivers on the same page (share a summary)
 
 NO LOGIN, NO ADS
-Open the app and start. Your records stay on your phone and are never sent to a server. There are no ads.
+Open the app and start. Your records stay on your phone and are never sent to a server. It works without an internet connection. There are no ads.
 
 TEMPERATURE LOG
 Tap + and - to match the thermometer reading, then save. Hold to change quickly. Works in Celsius and Fahrenheit.
@@ -28,7 +28,7 @@ SYMPTOM LOG
 Log cough, runny nose, sore throat, headache, stomachache, vomiting, diarrhea, rash and more with mild, moderate or severe. Add your own.
 
 DOSE LOG AND TIME SINCE LAST DOSE
-Tap once after giving a medicine. See how many hours and minutes have passed since the last dose of each medicine. Hold the button to log an earlier time. Add your own medicine names and reorder them.
+Tap once after giving a medicine. See how many hours and minutes have passed since the last dose of each medicine. Hold the button to log an earlier time. Works with any medicine, such as acetaminophen or ibuprofen. Add your own medicine names and reorder them.
 
 FEVER CHART
 View 24-hour, 3-day or 7-day charts with markers for when medicine was given.

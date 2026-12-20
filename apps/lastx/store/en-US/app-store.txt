@@ -9,15 +9,15 @@ LASTx RPN Financial Calculator
 [Subtitle] 30 max (now 27)
 TVM, NPV, IRR & engineering
 
-[Keywords] 100 max (now 98)
-amortization,mortgage,loan,cashflow,business,scientific,reverse,polish,notation,stack,cfa,interest
+[Keywords] 100 max (now 100)
+amortization,mortgage,loan,cashflow,business,scientific,reverse,polish,notation,stack,stats,interest
 
 [Promotional text] 170 max (now 149)
 Key the numbers, then the operation. See the whole stack, solve loans with TVM, check NPV and IRR on a cash flow list you can edit. Pay once, no ads.
 
 (App Store rejects combining marks such as x̂; write x-hat)
 
-[Description] 4000 max (now 3317)
+[Description] 4000 max (now 3410)
 LASTx is a reverse Polish notation (RPN) financial calculator that also works as a scientific and engineering calculator. Solve loans and mortgages with TVM, amortize any block of payments into interest, principal and balance, check NPV and IRR on a cash flow list, or switch to ENG notation and hyperbolics. LASTx is a paid app: no ads, no account, no tracking, and nothing to buy twice.
 
 WHAT IS AN RPN CALCULATOR?
@@ -64,6 +64,9 @@ One purchase on the App Store. No ads, no subscription, no in-app purchases. New
 
 PRIVATE
 LASTx works fully offline and never sends your numbers anywhere. Only your own iCloud backup, if you use it, can copy them.
+
+NOT INCLUDED
+Bond price and yield, programmer mode (HEX, BIN, bitwise) and unit conversion.
 
 LASTx is an independent app by 93 Studio, not affiliated with any calculator maker. Results are for reference; check important figures before you rely on them.
 

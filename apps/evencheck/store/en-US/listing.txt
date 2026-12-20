@@ -7,10 +7,10 @@ Evencheck: Checkbook Register
 [Short description] 80 chars max (now 76)
 Balance your checkbook in big text. Check off items to match your statement.
 
-[Full description] 4000 chars max (now 3538)
+[Full description] 4000 chars max (now 3682)
 Evencheck is a simple checkbook register and check ledger app for Android, made for older adults and anyone who wants large print and clear text. It helps you balance your checkbook and reconcile it with your bank statement, with no bank login, and it works offline.
 
-Write down every check, payment and deposit, just like a paper check register. Then check off what your bank shows. You see right away if the numbers match.
+Write down every check, payment and deposit, just like a paper check register. Then check off what your bank shows. You see right away if the numbers match. Use it as a checkbook balancer for your checking account, the same way you would use a paper transaction register.
 
 HOW TO BALANCE YOUR CHECKBOOK WITH EVENCHECK
 1. Write it down. Tap Payment or Deposit, type the amount on a big number pad, and add who it was for. Check numbers and dates are there when you need them.
@@ -23,7 +23,7 @@ TWO NUMBERS, ALWAYS IN SIGHT
 - Your bank should show: what your bank should say once it has everything you checked off.
 
 EASY TO READ AND USE
-- Large print and big buttons. Works with your phone's larger text setting.
+- Large print, big font and big buttons. Works with your phone's larger text setting.
 - Plain words, no banking jargon.
 - Recent payees and their last amount are one tap away.
 - Quick +$1, +$10, +$100 and +$1,000 buttons.
@@ -36,7 +36,7 @@ PRIVATE BY DESIGN
 - Everything you enter is kept on your phone, never on our servers. If Android backup is on, your phone can copy it to your own Google account so it moves to a new phone.
 - Each day you use Evencheck, it saves a dated backup to your phone's Download/Evencheck folder. The last 30 are kept, and you can restore from any of them.
 - Export an account as a CSV file for a spreadsheet, and share it only when you choose.
-- No sign-up, no ads, no tracking.
+- No sign-up, no ads, no tracking, no rating pop-ups.
 
 PRICE
 Evencheck is free for one account, such as Checking, for good. A single one-time purchase (US $4.99) adds as many accounts as you need, such as Savings, on this phone and any phone signed in to your Google account. No subscription.

@@ -4,14 +4,14 @@ Apple ID 6849089992, bundle kr.studio93.evencheck, SKU evencheck
 [Name] 30 max (29)
 Evencheck: Checkbook Register
 
-[Subtitle] 30 max (29)
-Check register in large print
+[Subtitle] 30 max (27)
+Check ledger in large print
 
 [Promotional text] 170 max
 Write down checks and deposits in big, clear text, then check off what your bank shows. Free for one account. No bank login, no sign-up, no ads.
 
 [Keywords] 100 max, words not already in the name or subtitle
-balance,ledger,bank,statement,reconcile,seniors,elderly,budget,offline,easy,money,tracker,account
+balance,bank,statement,reconcile,seniors,elderly,offline,checking,big,font,text,account,transaction
 
 [Support URL]
 https://dev-lesser.github.io/93studio/evencheck/support.html
@@ -32,7 +32,7 @@ Made with: flutter test test_store --update-goldens --dart-define=IOS=true
 [Description] 4000 max
 Evencheck is a simple checkbook register and check ledger for iPhone, made for older adults and anyone who wants large print and clear text. It helps you balance your checkbook and reconcile it with your bank statement, with no bank login, and it works offline.
 
-Write down every check, payment and deposit, just like a paper check register. Then check off what your bank shows. You see right away if the numbers match.
+Write down every check, payment and deposit, just like a paper check register. Then check off what your bank shows. You see right away if the numbers match. Use it as a checkbook balancer for your checking account, the same way you would use a paper transaction register.
 
 HOW TO BALANCE YOUR CHECKBOOK WITH EVENCHECK
 1. Write it down. Tap Payment or Deposit, type the amount on a big number pad, and add who it was for. Check numbers and dates are there when you need them.
@@ -58,7 +58,7 @@ PRIVATE BY DESIGN
 - Everything you enter is kept on your iPhone, never on our servers. Your iPhone's own iCloud backup includes it, so it moves to a new iPhone.
 - Each day you use Evencheck, it saves a dated backup on your iPhone. The last 30 are kept, and you can restore from any of them.
 - Export an account as a CSV file for a spreadsheet, and share it only when you choose.
-- No sign-up, no ads, no tracking.
+- No sign-up, no ads, no tracking, no rating pop-ups.
 
 PRICE
 Evencheck is free for one account, such as Checking, for good. A single one-time purchase (US $4.99) adds as many accounts as you need, such as Savings, on this iPhone and any iPhone signed in to your Apple Account. No subscription.

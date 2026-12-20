@@ -5,8 +5,8 @@ Reviewed 2026-12-17 by three adversarial reviewers (ASO, AEO, policy and claims 
 [App name] 30 chars max (30)
 LASTx RPN Financial Calculator
 
-[Short description] 80 chars max (78)
-TVM, NPV, IRR, amortization + scientific & engineering keys. Pay once, no ads.
+[Short description] 80 chars max (75)
+Visible stack, TVM, NPV, IRR, amortization, scientific and engineering keys
 
 [Full description] 4000 chars max
 LASTx is a reverse Polish notation (RPN) financial calculator that also works as a scientific and engineering calculator. Solve loans and mortgages with TVM, amortize any block of payments into interest, principal and balance, check NPV and IRR on a cash flow list, or switch to ENG notation and hyperbolics. LASTx is a paid app: no ads, no account, no tracking, and nothing to buy twice.
@@ -54,7 +54,10 @@ PAY ONCE
 One purchase on Google Play. No ads, no subscription, no in-app purchases. Switching Android phones? Install it again from Google Play with the same Google account and you don't pay again.
 
 PRIVATE
-No internet permission. LASTx never sends your numbers anywhere; only Android's own device backup, if you use it, can copy them.
+LASTx works fully offline and has no internet permission. It never sends your numbers anywhere; only Android's own device backup, if you use it, can copy them.
+
+NOT INCLUDED
+Bond price and yield, programmer mode (HEX, BIN, bitwise) and unit conversion.
 
 LASTx is an independent app by 93 Studio, not affiliated with any calculator maker. Results are for reference; check important figures before you rely on them.
 
