@@ -6,7 +6,7 @@ FlickWard: Kana Flick Typing
 [Short description] 80 characters max (now 79)
 Type Japanese kana by flick input to banish yokai swarms. For hiragana readers.
 
-[Full description] 4000 characters max (now 2482)
+[Full description] 4000 characters max (now 2497)
 FlickWard is a portrait roguelite typing defense game played with Japanese kana flick input. You type hiragana words to hold the line against swarms of yokai. Typing speed alone will not win: the allies and charms you pick decide how far you get. It is free to play, with ads and no in-app purchases.
 
 FlickWard is not a kana course. You should already read hiragana and know the 12-key flick layout. Words include voiced (dakuten) and small kana, and the game gets fast. If you can already flick, it doubles as flick-input practice.
@@ -14,7 +14,7 @@ FlickWard is not a kana course. You should already read hiragana and know the 12
 You type on an in-game 12-key flick keyboard (the standard Japanese phone layout). Romaji and QWERTY input are not supported.
 
 ■ Flick direction is your element
-Tap is spirit, left is thunder, up is wind, right is ice, down is fire. The kana in a word set the order of elements you hit with. Layer two different elements on a swarm to trigger a reaction.
+Tap is spirit, left is thunder, up is wind, right is ice, down is fire. The kana in each word decide which elements you hit with, and in what order. Layer two different elements on a swarm to trigger a reaction.
 
 ■ Finish a word, burst the swarm
 Each swarm's leader carries a word. Finishing it sets off a burst on that swarm.
@@ -26,16 +26,16 @@ Up to four yokai stand beside the fox and attack in turn each time you finish a 
 Pick one of three cards between rooms. Some charms grow as you type, some give power at a cost, some only work with the right ally. Every run builds differently.
 
 ■ 4 bosses, then it keeps going
-Kimon, Omukade, Nue and Kotodama each have a weak element. Beat the third boss to conquer the run, then keep going: longer words, more voiced and small kana, bigger swarms.
+Kimon, Omukade, Nue and Kotodama each have an elemental weakness. Beat the third boss to conquer the run, then keep going: longer words, more voiced and small kana, bigger swarms.
 
 ■ Made for repeat runs
 Spend souls to unlock charms and 11 permanent upgrades. Conquering a run opens a harder rank, up to rank 10. Higher ranks earn more souls.
 
 ■ Daily
-One daily run with the same conditions for everyone. It opens after you beat the first boss. Play it as often as you like; souls are given for the first run each day.
+One daily run with the same conditions for everyone. It opens after you beat the first boss. Play it as often as you like; only the first run each day earns souls.
 
 ■ Price and ads
-Free to download with no in-app purchases. Ads may be shown between runs. Separately, you can choose to watch a video ad for a continue, a card reroll or bonus souls.
+Free to download with no in-app purchases. Ads may be shown between runs. You can also choose to watch a video ad for a continue, a card reroll or bonus souls.
 
 ■ Audience and settings
-For hiragana readers from elementary school age to adults. The game asks your age once; players under 13 get child-directed ad settings. For players 13 and over, play data and crash reports are sent to improve the game (you can turn this off in Settings). Nothing is sent for players under 13. Menus are in English and Japanese. Vibration, screen shake and flick distance can be changed in Settings.
+For hiragana readers, from elementary schoolers to adults. The game asks your age once; players under 13 get child-directed ad settings. For players 13 and over, play data and crash reports are sent to improve the game (you can turn this off in Settings). Nothing is sent for players under 13. Menus are in English and Japanese. Vibration, screen shake and flick distance can be changed in Settings.

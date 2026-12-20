@@ -25,10 +25,10 @@ TEMPERATURE LOG
 Tap + and - to match the thermometer reading, then save. Hold to change quickly. Works in Celsius and Fahrenheit.
 
 SYMPTOM LOG
-Log cough, runny nose, sore throat, headache, stomachache, vomiting, diarrhea, rash and more with mild, moderate or severe. Add your own.
+Log cough, runny nose, sore throat, headache, stomachache, vomiting, diarrhea, rash and more as mild, moderate or severe. Add your own.
 
 DOSE LOG AND TIME SINCE LAST DOSE
-Tap once after giving a medicine. See how many hours and minutes have passed since the last dose of each medicine. Hold the button to log an earlier time. Works with any medicine, such as acetaminophen or ibuprofen. Add your own medicine names and reorder them.
+Tap once each time you give a dose. See how many hours and minutes have passed since the last dose of each medicine. Hold the button to log an earlier time. Works with any medicine, such as acetaminophen or ibuprofen. Add your own medicine names and reorder them.
 
 FEVER CHART
 View 24-hour, 3-day or 7-day charts with markers for when medicine was given.

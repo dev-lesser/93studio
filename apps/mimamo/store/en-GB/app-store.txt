@@ -14,7 +14,7 @@ baby,child,toddler,infant,family,sick,medicine,paracetamol,ibuprofen,cold,flu,co
 [Promotional text] 170 max (now 160)
 Log your child's temperature, symptoms and every dose in a few taps, and see the time since the last dose. One-time purchase. No ads, no login, no subscription.
 
-[Description] 4000 max (now 2128)
+[Description] 4000 max (now 2130)
 Mimamo is a fever, symptom and medicine log for parents and carers. You type in the reading from your own thermometer; the app does not measure temperature or recommend doses. No login, no ads, one-time purchase, and your records stay on your iPhone.
 
 When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo lets you record temperature, symptoms and doses in a few taps and see it all at a glance. Add parents, grandparents and children, and keep each person's log separate.
@@ -35,7 +35,7 @@ SYMPTOM LOG
 Log cough, runny nose, sore throat, headache, stomach ache, vomiting, diarrhoea, rash and more as mild, moderate or severe. Add your own.
 
 DOSE LOG AND TIME SINCE LAST DOSE
-Tap once after giving a medicine. See how many hours and minutes have passed since the last dose of each medicine. Hold the button to log an earlier time. Add your own medicine names and reorder them.
+Tap once each time you give a dose. See how many hours and minutes have passed since the last dose of each medicine. Hold the button to log an earlier time. Add your own medicine names and reorder them.
 
 FEVER CHART
 View 24-hour, 3-day or 7-day charts with markers for when medicine was given.

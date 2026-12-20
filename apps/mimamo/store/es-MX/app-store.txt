@@ -1,0 +1,54 @@
+App Store Connect > es-MX (Spanish, Mexico)
+Second English keyword set for the US storefront (Apple indexes es-MX there) and the page a Spanish-language device sees. The app ships English, Korean and Japanese, not Spanish. Symptom and dose screens need reading, so no Spanish keywords. Switch these fields to Spanish if app_es.arb is added.
+Description is a copy of en-US. Screenshots: none uploaded, App Store falls back to the primary language (en-US). Entered 2026-12-20, not submitted.
+
+[App name] 30 max (now 29)
+Mimamo: Last Dose & Fever Log
+
+[Subtitle] 30 max (now 29)
+Temperature diary for parents
+
+[Keywords] 100 max (now 91)
+time,since,kid,newborn,caregiver,babysitter,pediatrician,cough,rash,vomiting,record,illness
+
+[Promotional text] 170 max (now 167)
+Type in your thermometer reading, log symptoms and doses, and see the time since the last dose. Share a summary with the doctor. Interfaz en inglés, coreano y japonés.
+
+[Description] 4000 max (now 2172)
+Mimamo is a fever, symptom and medicine log for parents and caregivers. You type in the reading from your own thermometer; the app does not measure temperature or recommend doses. No login, no ads, one-time purchase, and your records stay on your iPhone.
+
+When your child has a fever, it's easy to lose track of what the temperature was and when the last dose was given. Mimamo lets you record temperature, symptoms and doses in a few taps and see it all at a glance. Add parents, grandparents and kids, and keep each person's log separate.
+
+WHEN IT HELPS
+- Tracking a baby's or child's fever as it rises and falls
+- Remembering when the last dose of fever reducer was given
+- Showing the pediatrician exactly when the fever started and how high it got
+- Keeping parents and caregivers on the same page (share a summary)
+
+NO LOGIN, NO ADS
+Open the app and start. There is no account and no ads. Mimamo has no server and never sends your records anywhere. It works without an internet connection.
+
+TEMPERATURE LOG
+Tap + and - to match the thermometer reading, then save. Hold to change quickly. Works in Celsius and Fahrenheit.
+
+SYMPTOM LOG
+Log cough, runny nose, sore throat, headache, stomachache, vomiting, diarrhea, rash and more as mild, moderate or severe. Add your own.
+
+DOSE LOG AND TIME SINCE LAST DOSE
+Tap once each time you give a dose. See how many hours and minutes have passed since the last dose of each medicine. Hold the button to log an earlier time. Works with any medicine, such as acetaminophen or ibuprofen. Add your own medicine names and reorder them.
+
+FEVER CHART
+View 24-hour, 3-day or 7-day charts with markers for when medicine was given.
+
+CLINIC SUMMARY
+Share a text or image summary of temperatures, symptoms and doses from the last 24 hours, 3 days or 7 days.
+
+FOR THE WHOLE FAMILY
+Add several people and keep each person's log and medicine list separate.
+
+Available in English, Korean and Japanese.
+
+ONE-TIME PURCHASE
+Pay once. No subscription, no ads, no in-app purchases, no account. Future updates are included.
+
+Mimamo is a logging tool. It does not diagnose, treat or recommend doses. Ask a doctor or pharmacist about medical decisions.

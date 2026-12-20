@@ -14,9 +14,9 @@ Write down every check, payment and deposit, just like a paper check register. T
 
 HOW TO BALANCE YOUR CHECKBOOK WITH EVENCHECK
 1. Write it down. Tap Payment or Deposit, type the amount on a big number pad, and add who it was for. Check numbers and dates are there when you need them.
-2. Check off what your bank shows. Open your bank statement or bank app and tap the circle next to each item that is there.
+2. Check off what your bank shows. Open your bank statement or bank app and tap the circle next to each item that shows up there.
 3. Same number? Press Yes. "Your bank should show" adds up only what you checked off. If your bank shows the same amount, press Yes and the matched items fold away into one card.
-4. Different number? Evencheck helps you find why. It asks one simple question at a time. Did you forget to check something off? Was an amount written down wrong? Was a deposit entered as a payment? Is there a bank fee you have not written down yet?
+4. Different number? Evencheck helps you find out why. It asks one simple question at a time. Did you forget to check something off? Was an amount written down wrong? Was a deposit entered as a payment? Is there a bank fee you have not written down yet?
 
 TWO NUMBERS, ALWAYS IN SIGHT
 - In your checkbook: what you really have, counting checks that have not cleared yet.
@@ -29,7 +29,7 @@ EASY TO READ AND USE
 - Quick +$1, +$10, +$100 and +$1,000 buttons.
 - Find any item by payee, check number or amount.
 - Show only payments, deposits or items not checked off yet. Sort by newest, oldest or biggest.
-- Light and dark appearance that follows your phone.
+- Light and dark mode that follows your phone's setting.
 
 PRIVATE BY DESIGN
 - Evencheck never connects to your bank. You type in your own entries.
@@ -39,7 +39,7 @@ PRIVATE BY DESIGN
 - No sign-up, no ads, no tracking, no rating pop-ups.
 
 PRICE
-Evencheck is free for one account, such as Checking, for good. A single one-time purchase (US $4.99) adds as many accounts as you need, such as Savings, on this phone and any phone signed in to your Google account. No subscription.
+One account, such as Checking, is free for good. A single one-time purchase (US $4.99) adds as many accounts as you need, such as Savings, on this phone and any phone signed in to your Google account. No subscription.
 
 QUESTIONS PEOPLE ASK
 Do I have to link my bank account?

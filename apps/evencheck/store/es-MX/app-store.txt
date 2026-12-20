@@ -1,0 +1,67 @@
+App Store Connect > es-MX (Spanish, Mexico)
+Second English keyword set for the US storefront (Apple indexes es-MX there) and the page a Spanish-language device sees. The app is English only. Spanish words would promise a Spanish app, so visible fields stay English and the promo says the UI is English.
+Description is a copy of en-US. Screenshots: none uploaded, App Store falls back to the primary language (en-US). Entered 2026-12-20, not submitted.
+
+[App name] 30 max (now 29)
+Evencheck: Checkbook Balancer
+
+[Subtitle] 30 max (now 27)
+Simple, easy, no bank login
+
+[Keywords] 100 max (now 98)
+check,register,book,tracker,outstanding,cleared,deposit,payment,senior,low,vision,manual,paper,csv
+
+[Promotional text] 170 max (now 152)
+Write down checks and deposits in big, clear text, then check off what your bank shows. Free for one account. No bank login, no ads. Interfaz en inglés.
+
+[Description] 4000 max (now 3619)
+Evencheck is a simple checkbook register and check ledger for iPhone, made for older adults and anyone who wants large print and clear text. It helps you balance your checkbook and reconcile it with your bank statement, with no bank login, and it works offline.
+
+Write down every check, payment and deposit, just like a paper check register. Then check off what your bank shows. You see right away if the numbers match. Use it as a checkbook balancer for your checking account, the same way you would use a paper transaction register.
+
+HOW TO BALANCE YOUR CHECKBOOK WITH EVENCHECK
+1. Write it down. Tap Payment or Deposit, type the amount on a big number pad, and add who it was for. Check numbers and dates are there when you need them.
+2. Check off what your bank shows. Open your bank statement or bank app and tap the circle next to each item that shows up there.
+3. Same number? Press Yes. "Your bank should show" adds up only what you checked off. If your bank shows the same amount, press Yes and the matched items fold away into one card.
+4. Different number? Evencheck helps you find out why. It asks one simple question at a time. Did you forget to check something off? Was an amount written down wrong? Was a deposit entered as a payment? Is there a bank fee you have not written down yet?
+
+TWO NUMBERS, ALWAYS IN SIGHT
+- In your checkbook: what you really have, counting checks that have not cleared yet.
+- Your bank should show: what your bank should say once it has everything you checked off.
+
+EASY TO READ AND USE
+- Large print and big buttons. Works with your iPhone's Larger Text setting.
+- Plain words, no banking jargon.
+- Recent payees and their last amount are one tap away.
+- Quick +$1, +$10, +$100 and +$1,000 buttons.
+- Find any item by payee, check number or amount.
+- Show only payments, deposits or items not checked off yet. Sort by newest, oldest or biggest.
+- Light and dark mode that follows your iPhone's setting.
+
+PRIVATE BY DESIGN
+- Evencheck never connects to your bank. You type in your own entries.
+- Everything you enter is kept on your iPhone, never on our servers. Your iPhone's own iCloud backup includes it, so it moves to a new iPhone.
+- Each day you use Evencheck, it saves a dated backup on your iPhone. The last 30 are kept, and you can restore from any of them.
+- Export an account as a CSV file for a spreadsheet, and share it only when you choose.
+- No sign-up, no ads, no tracking, no rating pop-ups.
+
+PRICE
+One account, such as Checking, is free for good. A single one-time purchase (US $4.99) adds as many accounts as you need, such as Savings, on this iPhone and any iPhone signed in to your Apple Account. No subscription.
+
+QUESTIONS PEOPLE ASK
+Do I have to link my bank account?
+No. You type in your own entries, just like a paper register.
+
+How do I balance or reconcile my checkbook on my iPhone?
+Enter your checks and deposits, open your bank statement, and check off each item your bank shows. When the two numbers match, press Yes.
+
+Is this a good checkbook app for seniors?
+Yes. Evencheck was made for seniors and older adults: large print, big buttons and plain words, and it works with your iPhone's Larger Text setting.
+
+Does it work offline?
+Yes. Everything except the one-time purchase works offline. Evencheck only goes online to talk to the App Store about that purchase, such as its price and whether you already bought it.
+
+How much does it cost?
+Free for one account. More accounts are a single one-time purchase of US $4.99.
+
+Evencheck is a record-keeping tool and does not give financial advice. Always compare with your official bank statement.

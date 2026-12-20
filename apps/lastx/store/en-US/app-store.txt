@@ -12,12 +12,12 @@ TVM, NPV, IRR & engineering
 [Keywords] 100 max (now 100)
 amortization,mortgage,loan,cashflow,business,scientific,reverse,polish,notation,stack,stats,interest
 
-[Promotional text] 170 max (now 149)
-Key the numbers, then the operation. See the whole stack, solve loans with TVM, check NPV and IRR on a cash flow list you can edit. Pay once, no ads.
+[Promotional text] 170 max (now 153)
+Key the numbers, then the operation. See the whole stack, solve loans with TVM, and check NPV and IRR on a cash flow list you can edit. Pay once, no ads.
 
 (App Store rejects combining marks such as x̂; write x-hat)
 
-[Description] 4000 max (now 3410)
+[Description] 4000 max (now 3406)
 LASTx is a reverse Polish notation (RPN) financial calculator that also works as a scientific and engineering calculator. Solve loans and mortgages with TVM, amortize any block of payments into interest, principal and balance, check NPV and IRR on a cash flow list, or switch to ENG notation and hyperbolics. LASTx is a paid app: no ads, no account, no tracking, and nothing to buy twice.
 
 WHAT IS AN RPN CALCULATOR?
@@ -27,7 +27,7 @@ THE KEYS YOU EXPECT
 - LAST x brings back the number you just lost
 - ENTER, x⇄y, R↓, CLx, CHS, EEX
 - STO and RCL with 10 registers, including STO+, STO−, STO×, STO÷
-- The back key takes back a digit; hold it to undo the last operation
+- The back key deletes a digit; hold it to undo the last operation
 - Addition and subtraction are done in decimal: 1,000,000.1 − 1,000,000 is 0.1, not 0.0999999999
 - Up to 12 digits on screen; fixed, scientific or engineering display
 
@@ -36,7 +36,7 @@ Turn on finance mode and the n, i, PV, PMT, FV row appears, with tabs for financ
 - TVM (time value of money) with BEG and END, 12× and 12÷, and RCL 12× / RCL 12÷ to read years and annual rate back
 - Cash flows with repeat counts, NPV (net present value) and IRR (internal rate of return). A cash flow list shows every flow above the keypad: tap one, type, ENTER. Insert a missed flow or take one out, and watch NPV and IRR update, instead of keying the whole project again
 - Loan amortization (AMORT) with interest, principal and balance, RND to cents, FIX then a digit to set the decimals
-- ∆DYS (actual and 30/360 days) and DATE, simple interest INT on 360 and 365 days
+- ∆DYS (actual and 30/360 days) and DATE, simple interest INT on a 360- or 365-day basis
 - Depreciation: SL, SOYD, DB
 - %, ∆% and %T are pinned next to ENTER when you first turn finance mode on
 - If an old value in a register is about to change your answer, a one-line tip says so. If n is rounded up, it shows the exact value. Tips can be turned off.
@@ -47,7 +47,7 @@ SCIENTIFIC AND ENGINEERING
 - sinh, cosh, tanh and their inverses
 - →H.MS, →H, H.MS+ and H.MS− for angles and times in degrees-minutes-seconds
 - Trig in degrees or radians, logs, e^x, 10^x, powers, x-th roots, factorial
-- nCr, nPr, and MOD that is exact for whole numbers
+- nCr, nPr, and exact MOD for whole numbers
 
 STATISTICS
 - Σ+ and Σ−, mean, weighted mean, standard deviation, linear estimate ŷ,r and x-hat,r
@@ -60,7 +60,7 @@ BUILT FOR A PHONE, NOT A PHOTO OF A CALCULATOR
 - Copy and paste numbers with either decimal separator
 
 PAY ONCE
-One purchase on the App Store. No ads, no subscription, no in-app purchases. New iPhone? Install it again from the App Store with the same Apple ID and you don't pay again.
+One purchase on the App Store. No ads, no subscription, no in-app purchases. New iPhone? Install it again from the App Store with the same Apple ID and you won't pay again.
 
 PRIVATE
 LASTx works fully offline and never sends your numbers anywhere. Only your own iCloud backup, if you use it, can copy them.
