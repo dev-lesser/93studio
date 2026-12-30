@@ -1,0 +1,49 @@
+Play Console > Store listing > English (en-GB)
+
+[App name] 30 characters max (now 26)
+FlickWard: Japanese Typing
+
+[Short description] 80 characters max (now 78)
+Kana flick typing roguelite: type hiragana, banish yokai. For hiragana readers
+
+[Full description] 4000 characters max (now 3125)
+FlickWard is a Japanese typing game for your phone. You flick-type hiragana words on a 12-key kana keyboard to hold the line against swarms of yokai. It is also a roguelite defence game with kana flick input: typing speed alone is not enough, and the allies and charms you pick shape how far you get. It is free to play, with ads and no in-app purchases.
+
+FlickWard is not a kana course. You should already read hiragana and know the 12-key flick layout. Words include voiced (dakuten) and small kana, and the game gets fast. If you already know the layout, FlickWard doubles as Japanese flick typing practice.
+
+You type on an in-game 12-key flick keyboard (the standard Japanese phone layout). Romaji and QWERTY input are not supported.
+
+■ Flick direction is your element
+Tap is spirit, left is thunder, up is wind, right is ice, down is fire. The kana in each word decide which elements you hit with, and in what order. Layer two different elements on a swarm to trigger a reaction.
+
+■ Finish a word, burst the swarm
+Each swarm's leader carries a word. Finishing it sets off a burst on that swarm.
+
+■ 9 allies
+Up to four allies stand beside the fox. When you finish a word, allies whose element appears in it attack in turn. One ally cancels typos instead. Two allies of the same element can stand together. Allies change form as they level up and evolve, and their moves get stronger.
+
+■ 30 charms
+Between rooms, pick one of three cards: allies or charms. Some charms grow as you type, some give power at a cost, some only work with the right ally. Every run is a different build.
+
+■ 4 bosses, then it keeps going
+Kimon (鬼門), Omukade (大百足), Nue (鵺) and Kotodama (言霊) each have an elemental weakness. Beat the third boss to clear the run, then keep going: longer words, more voiced and small kana, bigger swarms.
+
+■ Made for repeat runs
+Spend souls to unlock charms and 11 permanent upgrades. Clearing a run unlocks a harder rank, up to rank 10. Higher ranks earn more souls.
+
+■ Daily
+A new challenge each day. Permanent upgrades and ranks do not apply. It opens after you beat the first boss. Play it as often as you like; apart from the clear bonus, only the first run each day earns souls.
+
+■ Price and ads
+Free to download with no in-app purchases. Ads may be shown between runs. You can also choose to watch a video ad for a continue, a card reroll or bonus souls. Continues and ad rerolls are not available in the Daily.
+
+■ Audience and settings
+For players who can read hiragana. The game asks your age once; players under 13 get child-directed ad settings. For players 13 and over, play data and crash reports are sent to improve the game (you can turn this off in Settings). Play data and crash reports are not sent for players under 13. Menus are in English and Japanese. Vibration, screen shake and flick distance can be changed in Settings.
+
+■ FAQ
+Q. Does it teach hiragana?
+A. No. It is for players who can already read hiragana.
+Q. Can I type in romaji or use a QWERTY keyboard?
+A. No. You type on the in-game 12-key flick keyboard.
+Q. Are there in-app purchases?
+A. No. The game is free and supported by ads.
