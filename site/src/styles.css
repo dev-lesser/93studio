@@ -20,18 +20,31 @@ html { scroll-behavior: smooth; }
 body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI", sans-serif; letter-spacing: -0.01em; }
 
 .band { border-radius: 28px; overflow: hidden; }
+.panel > * { flex: 1; }
 .band-mimamo { background: var(--app-mimamo); color: #fff; }
 .band-evencheck { background: var(--app-evencheck); color: #f7f7f5; }
-.band-evencheck .status, .band-evencheck .bandlink { color: var(--app-evencheck-mint); }
+.band-evencheck .status:not(.status-live), .band-evencheck .bandlink { color: var(--app-evencheck-mint); }
 .band-evencheck .icon { outline: 1px solid rgba(255, 255, 255, .22); outline-offset: -1px; }
 .band-wolha { background: var(--app-wolha); color: var(--app-wolha-ink); }
 .band-lastx { background: var(--app-lastx); color: #fff; }
 .band-flickward { background: var(--app-flickward); color: var(--app-flickward-ink); }
-.phone-flickward { border-color: #0b0815; background: #0b0815; }
 .band .sub { opacity: .72; }
-.numeral { font-weight: 700; letter-spacing: -0.045em; line-height: .9; font-variant-numeric: tabular-nums; }
-.phone { width: min(100%, 280px); border: 7px solid #0e1a30; border-radius: 34px; overflow: hidden; background: #f5f6f8; box-shadow: 0 30px 60px -20px rgba(8, 16, 36, .55); }
-.phone img { display: block; width: 100%; height: auto; }
+/* App picker: a wrapping row of icons. */
+.pick { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; width: 96px; padding: 12px 4px 10px; border-radius: 20px; font-size: 13px; font-weight: 600; color: var(--color-text-secondary); transition: background .2s ease, color .2s ease; }
+.pick:hover { background: var(--color-background-surface); }
+.pick[aria-pressed="true"] { background: var(--color-background-surface); color: var(--color-text-primary); box-shadow: inset 0 0 0 2px var(--studio-blue); }
+.pick:focus-visible { outline: 3px solid var(--studio-blue); outline-offset: 3px; }
+@media (max-width: 560px) {
+  .pick-row { display: grid !important; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px !important; }
+  .pick { width: auto; padding: 8px 0; font-size: 11px; border-radius: 14px; }
+  .pick .icon { width: 44px; height: 44px; border-radius: 11px; }
+  .panel { min-height: 0; }
+}
+
+/* Panel: same height for every app; the screen runs off the bottom edge. */
+.panel { display: flex; min-height: 440px; animation: rise .45s cubic-bezier(.2, .7, .2, 1) both; }
+.screen { width: 264px; height: 400px; margin-top: 32px; border: 7px solid #0e0f14; border-bottom: 0; border-radius: 32px 32px 0 0; overflow: hidden; background: #0e0f14; box-shadow: 0 24px 48px -20px rgba(8, 16, 36, .55); }
+.screen img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .icon { width: 56px; height: 56px; border-radius: 14px; display: block; }
 .bandlink { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
 .bandlink:focus-visible, .plain a:focus-visible { outline: 3px solid var(--studio-blue); outline-offset: 3px; border-radius: 4px; }
@@ -48,17 +61,12 @@ body { font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI"
 .rise { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; animation-delay: var(--d, 0ms); }
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); }
 .reveal.is-in { opacity: 1; transform: none; }
-.numeral-btn { all: unset; cursor: pointer; display: block; border-radius: 12px; }
-.numeral-btn:focus-visible { outline: 3px solid currentColor; outline-offset: 6px; }
-.numeral-btn:hover .numeral { transform: scale(1.03); }
-.numeral { display: inline-block; transform-origin: left bottom; transition: transform .35s cubic-bezier(.2, .7, .2, 1); }
-.phone { transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
-.phone:hover { transform: translateY(-6px) rotate(-1deg); }
 @media (prefers-reduced-motion: reduce) {
-  #root, .rise { animation: none; }
+  #root, .rise, .panel { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .phone, .numeral { transition: none; }
 }
 
+.status-live { color: inherit; text-decoration: none; background: rgba(255, 255, 255, .24); }
+.status-live:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
 .status { display: inline-block; padding: 6px 10px; background: rgba(255, 255, 255, .14); border-radius: 8px; font-size: 13px; font-weight: 600; white-space: nowrap; }
 .band-wolha .status { background: rgba(58, 50, 38, .1); }
